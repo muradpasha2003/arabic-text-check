@@ -15,7 +15,11 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        os: [ubuntu-latest, macos-latest, windows-latest]
+        # Linux and Windows, not macOS: the action is plain Node, macOS uses the
+        # same POSIX path handling as Linux, and macOS runners queue for a long
+        # time on a new account, which leaves the whole run (and the badge)
+        # waiting on the one job that adds no coverage.
+        os: [ubuntu-latest, windows-latest]
         node: ["24"]
     steps:
       - uses: actions/checkout@v5

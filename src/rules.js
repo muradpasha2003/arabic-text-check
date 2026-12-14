@@ -22,7 +22,7 @@ const RULES = {
   tatweel: {
     severity: "notice",
     optIn: true,
-    title: "Tatweel used as padding",
+    title: "Long run of tatweel (U+0640)",
     description:
       "U+0640 TATWEEL in a run of four or more. Decoration and padding look identical in source, so this rule is off by default: it is opt-in through the rules input.",
     helpUri: "https://github.com/muradpasha2003/arabic-shaping-conformance#the-rules-behind-the-vectors",

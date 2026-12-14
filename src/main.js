@@ -190,6 +190,15 @@ function main() {
   }
 
   const roots = cfg.paths.length ? cfg.paths : ["."];
+  // A path that does not exist must not turn into a green run that scanned
+  // nothing: a typo in `paths` would otherwise disable the check silently.
+  const missing = roots.filter((r) => !fs.existsSync(r));
+  if (missing.length) {
+    const message = `path not found: ${missing.join(", ")} (working directory ${process.cwd()})`;
+    if (cfg.inAction) process.stdout.write(`::error title=Arabic text check::${message}\n`);
+    process.stderr.write(`arabic-text-check: ${message}\n`);
+    return 78;
+  }
   const textRules = cfg.rules.filter((r) => r !== "dependency");
   const findings = [];
   const scanned = { files: 0, withArabic: 0, bytes: 0 };

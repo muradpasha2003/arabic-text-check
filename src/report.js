@@ -4,6 +4,7 @@
 
 const fs = require("fs");
 const { RULES } = require("./rules");
+const libraries = require("../data/libraries.json");
 
 const SEVERITY_ORDER = { notice: 1, warning: 2, error: 3 };
 const SARIF_LEVEL = { notice: "note", warning: "warning", error: "error" };
@@ -98,7 +99,8 @@ function summaryMarkdown({ findings, stats, depStats, scanned, enabledRules, tit
     lines.push(
       `Dependencies: ${depStats.declared} declared in ${depStats.manifests} manifest(s); ` +
         `${depStats.measured} measured by the conformance kit (${depStats.failing + depStats.bidiMismatch} failing, ${depStats.clean} clean); ` +
-        `${depStats.censusOnly} in the census but not measured, so no verdict.`
+        `${depStats.censusOnly} in the census but not measured, so no verdict.` +
+        (libraries.measured_on ? ` Measured on ${libraries.measured_on}.` : "")
     );
   }
   const shown = findings.slice(0, 20);

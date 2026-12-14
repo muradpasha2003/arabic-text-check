@@ -166,6 +166,7 @@ def main():
         "generated": "tools/build-libraries.py",
         "kit": KIT,
         "vectors": {"count": len(vectors), "unicode_version": load(os.path.join(args.kit, "vectors", "vectors.json")).get("unicode_version")},
+        "measured_on": max((m["date"] for m in measured if m.get("date")), default=""),
         "measured": sorted(measured, key=lambda r: (r["registry"], r["name"])),
         "bidi": sorted(bidi_rows, key=lambda r: (r["registry"], r["name"])),
         "census": sorted(known, key=lambda r: (r["registry"], r["name"])),

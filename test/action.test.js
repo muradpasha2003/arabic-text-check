@@ -174,6 +174,12 @@ test("rules can be turned off by name", () => {
   assert.deepStrictEqual([...new Set(json.findings.map((f) => f.rule))], ["digits"]);
 });
 
+test("a path that does not exist is an error, not an empty pass", () => {
+  const out = run(["--path", "no/such/directory", "--json"]);
+  assert.strictEqual(out.status, 78);
+  assert.match(out.stderr, /path not found/);
+});
+
 test("an unknown rule is a configuration error, not a silent pass", () => {
   const out = run(["--path", clean, "--rules", "typo-rule"]);
   assert.strictEqual(out.status, 78);

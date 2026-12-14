@@ -1,0 +1,15 @@
+[project]
+name = "clean-fixture"
+version = "0.1.0"
+requires-python = ">=3.9"
+dependencies = [
+  "arabic-reshaper==3.1.0",
+  "requests>=2.31",
+]
+
+[project.optional-dependencies]
+docs = ["sphinx"]
+
+[tool.poetry.dependencies]
+python = "^3.10"
+bidi-js = "^1.1.0"

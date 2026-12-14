@@ -1,0 +1,4 @@
+# a PyPI dependency the kit measured
+pyarabicshaping==1.0
+python-bidi==0.6.12
+requests>=2

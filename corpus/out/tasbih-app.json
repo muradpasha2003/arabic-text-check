@@ -1,0 +1,25 @@
+{
+  "version": "0.1.0",
+  "scanned": {
+    "files": 4,
+    "withArabic": 1,
+    "bytes": 2875
+  },
+  "counts": {
+    "findings": 0,
+    "errors": 0,
+    "warnings": 0,
+    "notices": 0
+  },
+  "depStats": {
+    "manifests": 1,
+    "declared": 1,
+    "measured": 0,
+    "failing": 0,
+    "clean": 0,
+    "censusOnly": 0,
+    "bidiMismatch": 0
+  },
+  "findings": [],
+  "truncated": false
+}

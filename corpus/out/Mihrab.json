@@ -1,0 +1,1307 @@
+{
+  "version": "0.1.0",
+  "scanned": {
+    "files": 5944,
+    "withArabic": 1029,
+    "bytes": 67582403,
+    "collapsed": 168252
+  },
+  "counts": {
+    "findings": 127,
+    "errors": 0,
+    "warnings": 0,
+    "notices": 127
+  },
+  "depStats": {
+    "manifests": 4,
+    "declared": 56,
+    "measured": 0,
+    "failing": 0,
+    "clean": 0,
+    "censusOnly": 0,
+    "bidiMismatch": 0
+  },
+  "findings": [
+    {
+      "rule": "joiner",
+      "line": 24,
+      "column": 281,
+      "endColumn": 282,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+0020 \" \" on its left is not a letter that can join. …and 15 more like this in this file.",
+      "path": "__tests__/fixtures/hadithNawawi.json",
+      "data": {
+        "collapsed": 15
+      }
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 2542,
+      "endColumn": 2543,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06D6 \"ۖ\" on its right is not a letter that can join. …and 63 more like this in this file.",
+      "path": "assets/quran/tajweed/002.json",
+      "data": {
+        "collapsed": 63
+      }
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 2868,
+      "endColumn": 2869,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06D7 \"ۗ\" on its right is not a letter that can join. …and 32 more like this in this file.",
+      "path": "assets/quran/tajweed/003.json",
+      "data": {
+        "collapsed": 32
+      }
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 5626,
+      "endColumn": 5627,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06D6 \"ۖ\" on its right is not a letter that can join. …and 23 more like this in this file.",
+      "path": "assets/quran/tajweed/004.json",
+      "data": {
+        "collapsed": 23
+      }
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 1491,
+      "endColumn": 1492,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06DA \"ۚ\" on its right is not a letter that can join. …and 30 more like this in this file.",
+      "path": "assets/quran/tajweed/005.json",
+      "data": {
+        "collapsed": 30
+      }
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 9240,
+      "endColumn": 9241,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06DA \"ۚ\" on its right is not a letter that can join. …and 44 more like this in this file.",
+      "path": "assets/quran/tajweed/006.json",
+      "data": {
+        "collapsed": 44
+      }
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 4849,
+      "endColumn": 4850,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06D6 \"ۖ\" on its right is not a letter that can join. …and 53 more like this in this file.",
+      "path": "assets/quran/tajweed/007.json",
+      "data": {
+        "collapsed": 53
+      }
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 1559,
+      "endColumn": 1560,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06DA \"ۚ\" on its right is not a letter that can join.",
+      "path": "assets/quran/tajweed/008.json"
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 6609,
+      "endColumn": 6610,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06DA \"ۚ\" on its right is not a letter that can join.",
+      "path": "assets/quran/tajweed/008.json"
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 26857,
+      "endColumn": 26858,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06DA \"ۚ\" on its right is not a letter that can join.",
+      "path": "assets/quran/tajweed/008.json"
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 28226,
+      "endColumn": 28227,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06DA \"ۚ\" on its right is not a letter that can join.",
+      "path": "assets/quran/tajweed/008.json"
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 31329,
+      "endColumn": 31330,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06DA \"ۚ\" on its right is not a letter that can join.",
+      "path": "assets/quran/tajweed/008.json"
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 10265,
+      "endColumn": 10266,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06DA \"ۚ\" on its right is not a letter that can join. …and 15 more like this in this file.",
+      "path": "assets/quran/tajweed/009.json",
+      "data": {
+        "collapsed": 15
+      }
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 341,
+      "endColumn": 342,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06DA \"ۚ\" on its right is not a letter that can join. …and 16 more like this in this file.",
+      "path": "assets/quran/tajweed/010.json",
+      "data": {
+        "collapsed": 16
+      }
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 341,
+      "endColumn": 342,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06DA \"ۚ\" on its right is not a letter that can join. …and 15 more like this in this file.",
+      "path": "assets/quran/tajweed/011.json",
+      "data": {
+        "collapsed": 15
+      }
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 341,
+      "endColumn": 342,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06DA \"ۚ\" on its right is not a letter that can join. …and 26 more like this in this file.",
+      "path": "assets/quran/tajweed/012.json",
+      "data": {
+        "collapsed": 26
+      }
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 343,
+      "endColumn": 344,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06DA \"ۚ\" on its right is not a letter that can join. …and 12 more like this in this file.",
+      "path": "assets/quran/tajweed/013.json",
+      "data": {
+        "collapsed": 12
+      }
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 341,
+      "endColumn": 342,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06DA \"ۚ\" on its right is not a letter that can join. …and 11 more like this in this file.",
+      "path": "assets/quran/tajweed/014.json",
+      "data": {
+        "collapsed": 11
+      }
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 341,
+      "endColumn": 342,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06DA \"ۚ\" on its right is not a letter that can join.",
+      "path": "assets/quran/tajweed/015.json"
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 1515,
+      "endColumn": 1516,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06D7 \"ۗ\" on its right is not a letter that can join. …and 8 more like this in this file.",
+      "path": "assets/quran/tajweed/016.json",
+      "data": {
+        "collapsed": 8
+      }
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 2572,
+      "endColumn": 2573,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06DA \"ۚ\" on its right is not a letter that can join. …and 12 more like this in this file.",
+      "path": "assets/quran/tajweed/017.json",
+      "data": {
+        "collapsed": 12
+      }
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 3652,
+      "endColumn": 3653,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06D6 \"ۖ\" on its right is not a letter that can join. …and 13 more like this in this file.",
+      "path": "assets/quran/tajweed/018.json",
+      "data": {
+        "collapsed": 13
+      }
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 4995,
+      "endColumn": 4996,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06DA \"ۚ\" on its right is not a letter that can join. …and 8 more like this in this file.",
+      "path": "assets/quran/tajweed/019.json",
+      "data": {
+        "collapsed": 8
+      }
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 6239,
+      "endColumn": 6240,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06DA \"ۚ\" on its right is not a letter that can join. …and 12 more like this in this file.",
+      "path": "assets/quran/tajweed/020.json",
+      "data": {
+        "collapsed": 12
+      }
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 5697,
+      "endColumn": 5698,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06DA \"ۚ\" on its right is not a letter that can join. …and 12 more like this in this file.",
+      "path": "assets/quran/tajweed/021.json",
+      "data": {
+        "collapsed": 12
+      }
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 3106,
+      "endColumn": 3107,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06DA \"ۚ\" on its right is not a letter that can join. …and 5 more like this in this file.",
+      "path": "assets/quran/tajweed/022.json",
+      "data": {
+        "collapsed": 5
+      }
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 10719,
+      "endColumn": 10720,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06D6 \"ۖ\" on its right is not a letter that can join.",
+      "path": "assets/quran/tajweed/023.json"
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 12486,
+      "endColumn": 12487,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06D6 \"ۖ\" on its right is not a letter that can join.",
+      "path": "assets/quran/tajweed/023.json"
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 12949,
+      "endColumn": 12950,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06D6 \"ۖ\" on its right is not a letter that can join.",
+      "path": "assets/quran/tajweed/023.json"
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 14395,
+      "endColumn": 14396,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06D6 \"ۖ\" on its right is not a letter that can join.",
+      "path": "assets/quran/tajweed/023.json"
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 22717,
+      "endColumn": 22718,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06D6 \"ۖ\" on its right is not a letter that can join.",
+      "path": "assets/quran/tajweed/023.json"
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 2079,
+      "endColumn": 2080,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06DA \"ۚ\" on its right is not a letter that can join. …and 12 more like this in this file.",
+      "path": "assets/quran/tajweed/024.json",
+      "data": {
+        "collapsed": 12
+      }
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 3091,
+      "endColumn": 3092,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06DA \"ۚ\" on its right is not a letter that can join. …and 7 more like this in this file.",
+      "path": "assets/quran/tajweed/025.json",
+      "data": {
+        "collapsed": 7
+      }
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 2744,
+      "endColumn": 2745,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06D6 \"ۖ\" on its right is not a letter that can join.",
+      "path": "assets/quran/tajweed/026.json"
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 17246,
+      "endColumn": 17247,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06D6 \"ۖ\" on its right is not a letter that can join.",
+      "path": "assets/quran/tajweed/026.json"
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 24445,
+      "endColumn": 24446,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06DA \"ۚ\" on its right is not a letter that can join.",
+      "path": "assets/quran/tajweed/026.json"
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 25378,
+      "endColumn": 25379,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06D6 \"ۖ\" on its right is not a letter that can join.",
+      "path": "assets/quran/tajweed/026.json"
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 3962,
+      "endColumn": 3963,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06DA \"ۚ\" on its right is not a letter that can join. …and 7 more like this in this file.",
+      "path": "assets/quran/tajweed/027.json",
+      "data": {
+        "collapsed": 7
+      }
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 2327,
+      "endColumn": 2328,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06D7 \"ۗ\" on its right is not a letter that can join. …and 14 more like this in this file.",
+      "path": "assets/quran/tajweed/028.json",
+      "data": {
+        "collapsed": 14
+      }
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 1109,
+      "endColumn": 1110,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06DA \"ۚ\" on its right is not a letter that can join. …and 11 more like this in this file.",
+      "path": "assets/quran/tajweed/029.json",
+      "data": {
+        "collapsed": 11
+      }
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 1789,
+      "endColumn": 1790,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06D7 \"ۗ\" on its right is not a letter that can join. …and 6 more like this in this file.",
+      "path": "assets/quran/tajweed/030.json",
+      "data": {
+        "collapsed": 6
+      }
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 1388,
+      "endColumn": 1389,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06DA \"ۚ\" on its right is not a letter that can join. …and 9 more like this in this file.",
+      "path": "assets/quran/tajweed/031.json",
+      "data": {
+        "collapsed": 9
+      }
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 5862,
+      "endColumn": 5863,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06DA \"ۚ\" on its right is not a letter that can join.",
+      "path": "assets/quran/tajweed/032.json"
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 3108,
+      "endColumn": 3109,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06DA \"ۚ\" on its right is not a letter that can join.",
+      "path": "assets/quran/tajweed/033.json"
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 4310,
+      "endColumn": 4311,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06DA \"ۚ\" on its right is not a letter that can join.",
+      "path": "assets/quran/tajweed/033.json"
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 7680,
+      "endColumn": 7681,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06D6 \"ۖ\" on its right is not a letter that can join.",
+      "path": "assets/quran/tajweed/033.json"
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 10971,
+      "endColumn": 10972,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06DA \"ۚ\" on its right is not a letter that can join.",
+      "path": "assets/quran/tajweed/033.json"
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 11827,
+      "endColumn": 11828,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06DA \"ۚ\" on its right is not a letter that can join.",
+      "path": "assets/quran/tajweed/033.json"
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 8466,
+      "endColumn": 8467,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06DA \"ۚ\" on its right is not a letter that can join.",
+      "path": "assets/quran/tajweed/036.json"
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 13599,
+      "endColumn": 13600,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06DA \"ۚ\" on its right is not a letter that can join.",
+      "path": "assets/quran/tajweed/036.json"
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 13832,
+      "endColumn": 13833,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06D6 \"ۖ\" on its right is not a letter that can join.",
+      "path": "assets/quran/tajweed/036.json"
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 18076,
+      "endColumn": 18077,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06DA \"ۚ\" on its right is not a letter that can join.",
+      "path": "assets/quran/tajweed/036.json"
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 1421,
+      "endColumn": 1422,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06D6 \"ۖ\" on its right is not a letter that can join.",
+      "path": "assets/quran/tajweed/037.json"
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 20416,
+      "endColumn": 20417,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06DA \"ۚ\" on its right is not a letter that can join.",
+      "path": "assets/quran/tajweed/037.json"
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 1264,
+      "endColumn": 1265,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06D6 \"ۖ\" on its right is not a letter that can join. …and 6 more like this in this file.",
+      "path": "assets/quran/tajweed/038.json",
+      "data": {
+        "collapsed": 6
+      }
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 2445,
+      "endColumn": 2446,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06D7 \"ۗ\" on its right is not a letter that can join. …and 11 more like this in this file.",
+      "path": "assets/quran/tajweed/039.json",
+      "data": {
+        "collapsed": 11
+      }
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 2579,
+      "endColumn": 2580,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06DA \"ۚ\" on its right is not a letter that can join. …and 6 more like this in this file.",
+      "path": "assets/quran/tajweed/041.json",
+      "data": {
+        "collapsed": 6
+      }
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 3775,
+      "endColumn": 3776,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06D6 \"ۖ\" on its right is not a letter that can join. …and 12 more like this in this file.",
+      "path": "assets/quran/tajweed/042.json",
+      "data": {
+        "collapsed": 12
+      }
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 2312,
+      "endColumn": 2313,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06DA \"ۚ\" on its right is not a letter that can join. …and 9 more like this in this file.",
+      "path": "assets/quran/tajweed/043.json",
+      "data": {
+        "collapsed": 9
+      }
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 4105,
+      "endColumn": 4106,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06D6 \"ۖ\" on its right is not a letter that can join.",
+      "path": "assets/quran/tajweed/044.json"
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 2104,
+      "endColumn": 2105,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06D6 \"ۖ\" on its right is not a letter that can join. …and 5 more like this in this file.",
+      "path": "assets/quran/tajweed/045.json",
+      "data": {
+        "collapsed": 5
+      }
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 759,
+      "endColumn": 760,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06DA \"ۚ\" on its right is not a letter that can join. …and 6 more like this in this file.",
+      "path": "assets/quran/tajweed/046.json",
+      "data": {
+        "collapsed": 6
+      }
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 1983,
+      "endColumn": 1984,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06DA \"ۚ\" on its right is not a letter that can join.",
+      "path": "assets/quran/tajweed/047.json"
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 6020,
+      "endColumn": 6021,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06D6 \"ۖ\" on its right is not a letter that can join.",
+      "path": "assets/quran/tajweed/047.json"
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 6870,
+      "endColumn": 6871,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06DA \"ۚ\" on its right is not a letter that can join.",
+      "path": "assets/quran/tajweed/047.json"
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 7541,
+      "endColumn": 7542,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06DA \"ۚ\" on its right is not a letter that can join.",
+      "path": "assets/quran/tajweed/047.json"
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 9917,
+      "endColumn": 9918,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06D9 \"ۙ\" on its right is not a letter that can join.",
+      "path": "assets/quran/tajweed/047.json"
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 3851,
+      "endColumn": 3852,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06DA \"ۚ\" on its right is not a letter that can join. …and 7 more like this in this file.",
+      "path": "assets/quran/tajweed/048.json",
+      "data": {
+        "collapsed": 7
+      }
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 3916,
+      "endColumn": 3917,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06D6 \"ۖ\" on its right is not a letter that can join.",
+      "path": "assets/quran/tajweed/049.json"
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 6381,
+      "endColumn": 6382,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06DA \"ۚ\" on its right is not a letter that can join.",
+      "path": "assets/quran/tajweed/049.json"
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 7464,
+      "endColumn": 7465,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06D6 \"ۖ\" on its right is not a letter that can join.",
+      "path": "assets/quran/tajweed/049.json"
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 7987,
+      "endColumn": 7988,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06DA \"ۚ\" on its right is not a letter that can join.",
+      "path": "assets/quran/tajweed/049.json"
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 9090,
+      "endColumn": 9091,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06D6 \"ۖ\" on its right is not a letter that can join.",
+      "path": "assets/quran/tajweed/049.json"
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 806,
+      "endColumn": 807,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06D6 \"ۖ\" on its right is not a letter that can join.",
+      "path": "assets/quran/tajweed/050.json"
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 2802,
+      "endColumn": 2803,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06DA \"ۚ\" on its right is not a letter that can join.",
+      "path": "assets/quran/tajweed/050.json"
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 9409,
+      "endColumn": 9410,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06DA \"ۚ\" on its right is not a letter that can join.",
+      "path": "assets/quran/tajweed/050.json"
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 3205,
+      "endColumn": 3206,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06D6 \"ۖ\" on its right is not a letter that can join.",
+      "path": "assets/quran/tajweed/051.json"
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 6774,
+      "endColumn": 6775,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06D6 \"ۖ\" on its right is not a letter that can join.",
+      "path": "assets/quran/tajweed/052.json"
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 8080,
+      "endColumn": 8081,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06D6 \"ۖ\" on its right is not a letter that can join.",
+      "path": "assets/quran/tajweed/052.json"
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 6187,
+      "endColumn": 6188,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06DA \"ۚ\" on its right is not a letter that can join.",
+      "path": "assets/quran/tajweed/054.json"
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 1543,
+      "endColumn": 1544,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06D6 \"ۖ\" on its right is not a letter that can join.",
+      "path": "assets/quran/tajweed/057.json"
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 5349,
+      "endColumn": 5350,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06DA \"ۚ\" on its right is not a letter that can join.",
+      "path": "assets/quran/tajweed/057.json"
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 8010,
+      "endColumn": 8011,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06DA \"ۚ\" on its right is not a letter that can join.",
+      "path": "assets/quran/tajweed/057.json"
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 9860,
+      "endColumn": 9861,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06D6 \"ۖ\" on its right is not a letter that can join.",
+      "path": "assets/quran/tajweed/057.json"
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 14235,
+      "endColumn": 14236,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06D6 \"ۖ\" on its right is not a letter that can join.",
+      "path": "assets/quran/tajweed/057.json"
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 1289,
+      "endColumn": 1290,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06DA \"ۚ\" on its right is not a letter that can join. …and 7 more like this in this file.",
+      "path": "assets/quran/tajweed/058.json",
+      "data": {
+        "collapsed": 7
+      }
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 1819,
+      "endColumn": 1820,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06D6 \"ۖ\" on its right is not a letter that can join.",
+      "path": "assets/quran/tajweed/059.json"
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 8222,
+      "endColumn": 8223,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06D6 \"ۖ\" on its right is not a letter that can join.",
+      "path": "assets/quran/tajweed/059.json"
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 9008,
+      "endColumn": 9009,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06DA \"ۚ\" on its right is not a letter that can join.",
+      "path": "assets/quran/tajweed/059.json"
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 1171,
+      "endColumn": 1172,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06DA \"ۚ\" on its right is not a letter that can join.",
+      "path": "assets/quran/tajweed/060.json"
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 4813,
+      "endColumn": 4814,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06D6 \"ۖ\" on its right is not a letter that can join.",
+      "path": "assets/quran/tajweed/061.json"
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 1797,
+      "endColumn": 1798,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06DA \"ۚ\" on its right is not a letter that can join.",
+      "path": "assets/quran/tajweed/062.json"
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 4533,
+      "endColumn": 4534,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06DA \"ۚ\" on its right is not a letter that can join.",
+      "path": "assets/quran/tajweed/062.json"
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 4821,
+      "endColumn": 4822,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06DA \"ۚ\" on its right is not a letter that can join.",
+      "path": "assets/quran/tajweed/063.json"
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 2928,
+      "endColumn": 2929,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06DA \"ۚ\" on its right is not a letter that can join.",
+      "path": "assets/quran/tajweed/064.json"
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 3665,
+      "endColumn": 3666,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06DA \"ۚ\" on its right is not a letter that can join.",
+      "path": "assets/quran/tajweed/064.json"
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 4063,
+      "endColumn": 4064,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06D6 \"ۖ\" on its right is not a letter that can join.",
+      "path": "assets/quran/tajweed/064.json"
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 5050,
+      "endColumn": 5051,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06DA \"ۚ\" on its right is not a letter that can join.",
+      "path": "assets/quran/tajweed/065.json"
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 5791,
+      "endColumn": 5792,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06D6 \"ۖ\" on its right is not a letter that can join.",
+      "path": "assets/quran/tajweed/065.json"
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 7033,
+      "endColumn": 7034,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06D6 \"ۖ\" on its right is not a letter that can join.",
+      "path": "assets/quran/tajweed/065.json"
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 1529,
+      "endColumn": 1530,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06D6 \"ۖ\" on its right is not a letter that can join.",
+      "path": "assets/quran/tajweed/066.json"
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 1806,
+      "endColumn": 1807,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06D6 \"ۖ\" on its right is not a letter that can join.",
+      "path": "assets/quran/tajweed/066.json"
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 906,
+      "endColumn": 907,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06D6 \"ۖ\" on its right is not a letter that can join.",
+      "path": "assets/quran/tajweed/067.json"
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 4960,
+      "endColumn": 4961,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06D6 \"ۖ\" on its right is not a letter that can join.",
+      "path": "assets/quran/tajweed/067.json"
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 8292,
+      "endColumn": 8293,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06D6 \"ۖ\" on its right is not a letter that can join.",
+      "path": "assets/quran/tajweed/067.json"
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 2681,
+      "endColumn": 2682,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06DA \"ۚ\" on its right is not a letter that can join.",
+      "path": "assets/quran/tajweed/069.json"
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 1131,
+      "endColumn": 1132,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06DA \"ۚ\" on its right is not a letter that can join.",
+      "path": "assets/quran/tajweed/071.json"
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 4585,
+      "endColumn": 4586,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06D6 \"ۖ\" on its right is not a letter that can join.",
+      "path": "assets/quran/tajweed/071.json"
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 4879,
+      "endColumn": 4880,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06DA \"ۚ\" on its right is not a letter that can join.",
+      "path": "assets/quran/tajweed/073.json"
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 5204,
+      "endColumn": 5205,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06DA \"ۚ\" on its right is not a letter that can join.",
+      "path": "assets/quran/tajweed/073.json"
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 3017,
+      "endColumn": 3018,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06D9 \"ۙ\" on its right is not a letter that can join.",
+      "path": "assets/quran/tajweed/074.json"
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 5907,
+      "endColumn": 5908,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06D6 \"ۖ\" on its right is not a letter that can join.",
+      "path": "assets/quran/tajweed/074.json"
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 3660,
+      "endColumn": 3661,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06D6 \"ۖ\" on its right is not a letter that can join.",
+      "path": "assets/quran/tajweed/078.json"
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 2148,
+      "endColumn": 2149,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06D6 \"ۖ\" on its right is not a letter that can join.",
+      "path": "assets/quran/tajweed/082.json"
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 1738,
+      "endColumn": 1739,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06D6 \"ۖ\" on its right is not a letter that can join.",
+      "path": "assets/quran/tajweed/083.json"
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 2141,
+      "endColumn": 2142,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06D6 \"ۖ\" on its right is not a letter that can join.",
+      "path": "assets/quran/tajweed/089.json"
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 2474,
+      "endColumn": 2475,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06D6 \"ۖ\" on its right is not a letter that can join.",
+      "path": "assets/quran/tajweed/098.json"
+    },
+    {
+      "rule": "joiner",
+      "line": 1,
+      "column": 598,
+      "endColumn": 599,
+      "severity": "notice",
+      "message": "ZWNJ (U+200C) has no effect: it is not breaking a join, because U+06D6 \"ۖ\" on its right is not a letter that can join.",
+      "path": "assets/quran/tajweed/104.json"
+    },
+    {
+      "rule": "presentation-forms",
+      "line": 77,
+      "column": 77,
+      "endColumn": 78,
+      "severity": "notice",
+      "message": "1 pre-shaped character (U+FB50) — the shaped form of \"ٱ\". Store logical-order Arabic and let the renderer shape it. Text pasted from a PDF, a chat window or a screenshot arrives shaped like this.",
+      "data": {
+        "logical": "ٱ"
+      },
+      "path": "desktop/scripts/steps-no-select.js"
+    },
+    {
+      "rule": "presentation-forms",
+      "line": 77,
+      "column": 80,
+      "endColumn": 81,
+      "severity": "notice",
+      "message": "1 pre-shaped character (U+FE70) — the shaped form of \"ً\". Store logical-order Arabic and let the renderer shape it. Text pasted from a PDF, a chat window or a screenshot arrives shaped like this.",
+      "data": {
+        "logical": "ً"
+      },
+      "path": "desktop/scripts/steps-no-select.js"
+    },
+    {
+      "rule": "presentation-forms",
+      "line": 279,
+      "column": 26,
+      "endColumn": 27,
+      "severity": "notice",
+      "message": "1 pre-shaped character (U+FC41) — the shaped form of \"لخ\". Store logical-order Arabic and let the renderer shape it. Text pasted from a PDF, a chat window or a screenshot arrives shaped like this.",
+      "data": {
+        "logical": "لخ"
+      },
+      "path": "docs/design/riwayat-plan.md"
+    },
+    {
+      "rule": "presentation-forms",
+      "line": 279,
+      "column": 28,
+      "endColumn": 29,
+      "severity": "notice",
+      "message": "1 pre-shaped character (U+FC42) — the shaped form of \"لم\". Store logical-order Arabic and let the renderer shape it. Text pasted from a PDF, a chat window or a screenshot arrives shaped like this.",
+      "data": {
+        "logical": "لم"
+      },
+      "path": "docs/design/riwayat-plan.md"
+    },
+    {
+      "rule": "presentation-forms",
+      "line": 279,
+      "column": 30,
+      "endColumn": 31,
+      "severity": "notice",
+      "message": "1 pre-shaped character (U+FC43) — the shaped form of \"لى\". Store logical-order Arabic and let the renderer shape it. Text pasted from a PDF, a chat window or a screenshot arrives shaped like this.",
+      "data": {
+        "logical": "لى"
+      },
+      "path": "docs/design/riwayat-plan.md"
+    },
+    {
+      "rule": "presentation-forms",
+      "line": 279,
+      "column": 32,
+      "endColumn": 33,
+      "severity": "notice",
+      "message": "1 pre-shaped character (U+FC44) — the shaped form of \"لي\". Store logical-order Arabic and let the renderer shape it. Text pasted from a PDF, a chat window or a screenshot arrives shaped like this.",
+      "data": {
+        "logical": "لي"
+      },
+      "path": "docs/design/riwayat-plan.md"
+    },
+    {
+      "rule": "presentation-forms",
+      "line": 279,
+      "column": 34,
+      "endColumn": 35,
+      "severity": "notice",
+      "message": "1 pre-shaped character (U+FC45) — the shaped form of \"مج\". Store logical-order Arabic and let the renderer shape it. Text pasted from a PDF, a chat window or a screenshot arrives shaped like this.",
+      "data": {
+        "logical": "مج"
+      },
+      "path": "docs/design/riwayat-plan.md"
+    },
+    {
+      "rule": "presentation-forms",
+      "line": 1,
+      "column": 56,
+      "endColumn": 57,
+      "severity": "notice",
+      "message": "1 pre-shaped character (U+FC41) — the shaped form of \"لخ\". Store logical-order Arabic and let the renderer shape it. Text pasted from a PDF, a chat window or a screenshot arrives shaped like this. …and 83846 more like this in this file.",
+      "data": {
+        "logical": "لخ",
+        "collapsed": 83846
+      },
+      "path": "src/quran/data/mushafLayoutV2.json"
+    },
+    {
+      "rule": "presentation-forms",
+      "line": 1,
+      "column": 55,
+      "endColumn": 56,
+      "severity": "notice",
+      "message": "1 pre-shaped character (U+FC41) — the shaped form of \"لخ\". Store logical-order Arabic and let the renderer shape it. Text pasted from a PDF, a chat window or a screenshot arrives shaped like this. …and 83846 more like this in this file.",
+      "data": {
+        "logical": "لخ",
+        "collapsed": 83846
+      },
+      "path": "src/quran/data/mushafLayoutV4.json"
+    }
+  ],
+  "truncated": false
+}

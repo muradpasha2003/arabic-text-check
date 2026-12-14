@@ -1,0 +1,74 @@
+{
+  "version": "0.1.0",
+  "scanned": {
+    "files": 194,
+    "withArabic": 104,
+    "bytes": 5345972
+  },
+  "counts": {
+    "findings": 5,
+    "errors": 0,
+    "warnings": 1,
+    "notices": 4
+  },
+  "depStats": {
+    "manifests": 0,
+    "declared": 0,
+    "measured": 0,
+    "failing": 0,
+    "clean": 0,
+    "censusOnly": 0,
+    "bidiMismatch": 0
+  },
+  "findings": [
+    {
+      "rule": "joiner",
+      "line": 3102,
+      "column": 10,
+      "endColumn": 11,
+      "severity": "notice",
+      "message": "ZWJ (U+200D) has no effect: a joiner with nothing to join, because U+0651 \"ّ\" on its right is not a letter that can join.",
+      "path": "naftawayh/create_verbstamp.py"
+    },
+    {
+      "rule": "joiner",
+      "line": 3077,
+      "column": 10,
+      "endColumn": 11,
+      "severity": "notice",
+      "message": "ZWJ (U+200D) has no effect: a joiner with nothing to join, because U+0651 \"ّ\" on its right is not a letter that can join.",
+      "path": "naftawayh/verb_dictionary.py"
+    },
+    {
+      "rule": "joiner",
+      "line": 1838,
+      "column": 5,
+      "endColumn": 6,
+      "severity": "notice",
+      "message": "ZWJ (U+200D) has no effect: a joiner with nothing to join, because U+0027 \"'\" on its right is not a letter that can join.",
+      "path": "naftawayh/verb_stamp.py"
+    },
+    {
+      "rule": "joiner",
+      "line": 1838,
+      "column": 18,
+      "endColumn": 19,
+      "severity": "notice",
+      "message": "ZWJ (U+200D) has no effect: a joiner with nothing to join, because U+0651 \"ّ\" on its right is not a letter that can join.",
+      "path": "naftawayh/verb_stamp.py"
+    },
+    {
+      "rule": "presentation-forms",
+      "line": 341,
+      "column": 4,
+      "endColumn": 5,
+      "message": "1 pre-shaped character (U+FEF7) — the shaped form of \"لأ\". Store logical-order Arabic and let the renderer shape it. Text pasted from a PDF, a chat window or a screenshot arrives shaped like this.",
+      "data": {
+        "logical": "لأ"
+      },
+      "severity": "warning",
+      "path": "qalsadi/stem_verb.py"
+    }
+  ],
+  "truncated": false
+}

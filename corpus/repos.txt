@@ -1,0 +1,16 @@
+# The corpus this action was measured against.
+#
+# One repository per line: owner/name  commit  what it is
+# All of them are public, all of them are real Arabic text in source, and none
+# of them were written to make this action look good.
+FekyBaz/Tathabbut                                       66d1c81  TypeScript browser extension, Egyptian Arabic abuse rules
+FekyBaz/ajr_layanqate3                                  dde1086  JavaScript adhkar/du'a platform, Arabic content throughout
+muradpasha2003/arabic-shaping-conformance               268690c  the conformance kit itself
+muradpasha2003/harf                                     f866d7b  C shaper, the reference implementation
+mpcabd/python-arabic-reshaper                           934ef08  PyPI arabic-reshaper, presentation-form tables and their tests
+homayounmmdy/rtl-text-tools                             69ad95b  small RTL text utility library
+zonetecde/QuranCaption                                  5796337  Quran recitation captioning app, QPC glyph data
+MTG/ArabicTransliterator                                df0296c  Arabic transliteration and morphology, large word lists
+wikimedia/mediawiki-services-wikispeech-mishkal         011cb2f  Arabic diacritization service, keyboard tables
+harakatismail97-art/tasbih-app                          bc484cd  small Arabic tasbih app
+MihrabHQ/Mihrab                                         1c0a3fa  Quran reading app, per-glyph mushaf layout data

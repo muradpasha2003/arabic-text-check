@@ -1,0 +1,124 @@
+{
+  "version": "0.1.0",
+  "scanned": {
+    "files": 44,
+    "withArabic": 5,
+    "bytes": 255831
+  },
+  "counts": {
+    "findings": 6,
+    "errors": 0,
+    "warnings": 6,
+    "notices": 0
+  },
+  "depStats": {
+    "manifests": 3,
+    "declared": 9,
+    "measured": 8,
+    "failing": 6,
+    "clean": 2,
+    "censusOnly": 0,
+    "bidiMismatch": 0
+  },
+  "findings": [
+    {
+      "rule": "dependency",
+      "severity": "warning",
+      "line": 7,
+      "column": 1,
+      "endColumn": 1,
+      "message": "`arabic-persian-reshaper` 1.0.1 fails 3 of the 37 Arabic shaping conformance vectors: zwj-001 (zwnj-zwj), zwj-002 (zwnj-zwj), maksura-001 (alef-maksura); 4 more it cannot do at all. Example: U+200D ZERO WIDTH JOINER has joining type C (join-causing), so the BEHs on either side join through it: initial U+FE91 and final U+FE90. Measured 2026-12-14: https://github.com/muradpasha2003/arabic-shaping-conformance/blob/main/RESULTS.md",
+      "data": {
+        "library": "arabic-persian-reshaper",
+        "vectors": [
+          "zwj-001",
+          "zwj-002",
+          "maksura-001"
+        ]
+      },
+      "path": "adapters/js/package.json"
+    },
+    {
+      "rule": "dependency",
+      "severity": "warning",
+      "line": 8,
+      "column": 1,
+      "endColumn": 1,
+      "message": "`arabic-reshaper` 1.1.0 fails 2 of the 37 Arabic shaping conformance vectors: zwj-001 (zwnj-zwj), zwj-002 (zwnj-zwj); 4 more it cannot do at all. Example: U+200D ZERO WIDTH JOINER has joining type C (join-causing), so the BEHs on either side join through it: initial U+FE91 and final U+FE90. Measured 2026-12-14: https://github.com/muradpasha2003/arabic-shaping-conformance/blob/main/RESULTS.md",
+      "data": {
+        "library": "arabic-reshaper",
+        "vectors": [
+          "zwj-001",
+          "zwj-002"
+        ]
+      },
+      "path": "adapters/js/package.json"
+    },
+    {
+      "rule": "dependency",
+      "severity": "warning",
+      "line": 9,
+      "column": 1,
+      "endColumn": 1,
+      "message": "`naqqash` 0.2.0 fails 2 of the 37 Arabic shaping conformance vectors: zwj-001 (zwnj-zwj), zwj-002 (zwnj-zwj); 4 more it cannot do at all. Example: U+200D ZERO WIDTH JOINER has joining type C (join-causing), so the BEHs on either side join through it: initial U+FE91 and final U+FE90. Measured 2026-12-14: https://github.com/muradpasha2003/arabic-shaping-conformance/blob/main/RESULTS.md",
+      "data": {
+        "library": "naqqash",
+        "vectors": [
+          "zwj-001",
+          "zwj-002"
+        ]
+      },
+      "path": "adapters/js/package.json"
+    },
+    {
+      "rule": "dependency",
+      "severity": "warning",
+      "line": 14,
+      "column": 1,
+      "endColumn": 1,
+      "message": "`arabic-persian-reshaper` 1.0.1 fails 3 of the 37 Arabic shaping conformance vectors: zwj-001 (zwnj-zwj), zwj-002 (zwnj-zwj), maksura-001 (alef-maksura); 4 more it cannot do at all. Example: U+200D ZERO WIDTH JOINER has joining type C (join-causing), so the BEHs on either side join through it: initial U+FE91 and final U+FE90. Measured 2026-12-14: https://github.com/muradpasha2003/arabic-shaping-conformance/blob/main/RESULTS.md",
+      "data": {
+        "library": "arabic-persian-reshaper",
+        "vectors": [
+          "zwj-001",
+          "zwj-002",
+          "maksura-001"
+        ]
+      },
+      "path": "site/package.json"
+    },
+    {
+      "rule": "dependency",
+      "severity": "warning",
+      "line": 15,
+      "column": 1,
+      "endColumn": 1,
+      "message": "`arabic-reshaper` 1.1.0 fails 2 of the 37 Arabic shaping conformance vectors: zwj-001 (zwnj-zwj), zwj-002 (zwnj-zwj); 4 more it cannot do at all. Example: U+200D ZERO WIDTH JOINER has joining type C (join-causing), so the BEHs on either side join through it: initial U+FE91 and final U+FE90. Measured 2026-12-14: https://github.com/muradpasha2003/arabic-shaping-conformance/blob/main/RESULTS.md",
+      "data": {
+        "library": "arabic-reshaper",
+        "vectors": [
+          "zwj-001",
+          "zwj-002"
+        ]
+      },
+      "path": "site/package.json"
+    },
+    {
+      "rule": "dependency",
+      "severity": "warning",
+      "line": 17,
+      "column": 1,
+      "endColumn": 1,
+      "message": "`naqqash` 0.2.0 fails 2 of the 37 Arabic shaping conformance vectors: zwj-001 (zwnj-zwj), zwj-002 (zwnj-zwj); 4 more it cannot do at all. Example: U+200D ZERO WIDTH JOINER has joining type C (join-causing), so the BEHs on either side join through it: initial U+FE91 and final U+FE90. Measured 2026-12-14: https://github.com/muradpasha2003/arabic-shaping-conformance/blob/main/RESULTS.md",
+      "data": {
+        "library": "naqqash",
+        "vectors": [
+          "zwj-001",
+          "zwj-002"
+        ]
+      },
+      "path": "site/package.json"
+    }
+  ],
+  "truncated": false
+}

@@ -1,0 +1,1051 @@
+{
+ "generated": "tools/build-libraries.py",
+ "kit": {
+  "repo": "https://github.com/muradpasha2003/arabic-shaping-conformance",
+  "site": "https://muradpasha2003.github.io/arabic-shaping-conformance/",
+  "results": "https://github.com/muradpasha2003/arabic-shaping-conformance/blob/main/RESULTS.md",
+  "bidi_results": "https://github.com/muradpasha2003/arabic-shaping-conformance/blob/main/bidi/RESULTS.md"
+ },
+ "vectors": {
+  "count": 37,
+  "unicode_version": "18.0.0"
+ },
+ "measured": [
+  {
+   "registry": "npm",
+   "name": "@basharh/arabic-reshaper",
+   "kind": "shaping",
+   "version": "1.1.0",
+   "date": "2026-12-14",
+   "homepage": "https://github.com/louy/Javascript-Arabic-Reshaper#readme",
+   "entry": "default.convertArabic",
+   "vectors": 37,
+   "pass": 30,
+   "fail": 2,
+   "unsupported": 4,
+   "disputed_misses": 1,
+   "failing": [
+    {
+     "id": "zwj-001",
+     "category": "zwnj-zwj",
+     "why": "U+200D ZERO WIDTH JOINER has joining type C (join-causing), so the BEHs on either side join through it: initial U+FE91 and final U+FE90."
+    },
+    {
+     "id": "zwj-002",
+     "category": "zwnj-zwj",
+     "why": "A trailing ZWJ is join-causing, so the BEH before it is initial U+FE91 even though nothing follows."
+    }
+   ]
+  },
+  {
+   "registry": "npm",
+   "name": "@devsamhan/arabic-bidi",
+   "kind": "shaping",
+   "version": "1.0.2",
+   "date": "2026-12-14",
+   "homepage": "https://github.com/devsamhan/devsamhan-arabic",
+   "entry": "default.reshape",
+   "vectors": 37,
+   "pass": 27,
+   "fail": 5,
+   "unsupported": 4,
+   "disputed_misses": 1,
+   "failing": [
+    {
+     "id": "zwj-001",
+     "category": "zwnj-zwj",
+     "why": "U+200D ZERO WIDTH JOINER has joining type C (join-causing), so the BEHs on either side join through it: initial U+FE91 and final U+FE90."
+    },
+    {
+     "id": "zwj-002",
+     "category": "zwnj-zwj",
+     "why": "A trailing ZWJ is join-causing, so the BEH before it is initial U+FE91 even though nothing follows."
+    },
+    {
+     "id": "lig-001",
+     "category": "ligature",
+     "why": "LAM followed by ALEF is a mandatory ligature: the isolated form is U+FEFB (UnicodeData.txt decomposition of U+FEFB is <isolated> 0644 0627)."
+    },
+    {
+     "id": "lig-002",
+     "category": "ligature",
+     "why": "The lam-alef pair takes its final form U+FEFC after a joining letter, and BEH before it is initial U+FE91."
+    },
+    {
+     "id": "lig-003",
+     "category": "ligature",
+     "why": "The isolated lam-alef U+FEFB ends in ALEF, which is R and does not join forward, so the BEH after it is isolated U+FE8F."
+    }
+   ]
+  },
+  {
+   "registry": "npm",
+   "name": "arabic-persian-reshaper",
+   "kind": "shaping",
+   "version": "1.0.1",
+   "date": "2026-12-14",
+   "homepage": "https://github.com/soimy/arabic-persian-reshaper#readme",
+   "entry": "ArabicShaper.convertArabic",
+   "vectors": 37,
+   "pass": 29,
+   "fail": 3,
+   "unsupported": 4,
+   "disputed_misses": 1,
+   "failing": [
+    {
+     "id": "zwj-001",
+     "category": "zwnj-zwj",
+     "why": "U+200D ZERO WIDTH JOINER has joining type C (join-causing), so the BEHs on either side join through it: initial U+FE91 and final U+FE90."
+    },
+    {
+     "id": "zwj-002",
+     "category": "zwnj-zwj",
+     "why": "A trailing ZWJ is join-causing, so the BEH before it is initial U+FE91 even though nothing follows."
+    },
+    {
+     "id": "maksura-001",
+     "category": "alef-maksura",
+     "why": "U+0649 ALEF MAKSURA has isolated form U+FEEF and final form U+FEF0; after a joining BEH it takes the final form U+FEF0, which is the pair..."
+    }
+   ]
+  },
+  {
+   "registry": "npm",
+   "name": "arabic-reshaper",
+   "kind": "shaping",
+   "version": "1.1.0",
+   "date": "2026-12-14",
+   "homepage": "https://github.com/louy/Javascript-Arabic-Reshaper#readme",
+   "entry": "default.reshape",
+   "vectors": 37,
+   "pass": 30,
+   "fail": 2,
+   "unsupported": 4,
+   "disputed_misses": 1,
+   "failing": [
+    {
+     "id": "zwj-001",
+     "category": "zwnj-zwj",
+     "why": "U+200D ZERO WIDTH JOINER has joining type C (join-causing), so the BEHs on either side join through it: initial U+FE91 and final U+FE90."
+    },
+    {
+     "id": "zwj-002",
+     "category": "zwnj-zwj",
+     "why": "A trailing ZWJ is join-causing, so the BEH before it is initial U+FE91 even though nothing follows."
+    }
+   ]
+  },
+  {
+   "registry": "npm",
+   "name": "js-arabic-reshaper",
+   "kind": "shaping",
+   "version": "1.0.0",
+   "date": "2026-12-14",
+   "homepage": "https://github.com/mapmeld/js-arabic-reshaper#readme",
+   "entry": "default.reshape",
+   "vectors": 37,
+   "pass": 25,
+   "fail": 7,
+   "unsupported": 4,
+   "disputed_misses": 1,
+   "failing": [
+    {
+     "id": "zwj-001",
+     "category": "zwnj-zwj",
+     "why": "U+200D ZERO WIDTH JOINER has joining type C (join-causing), so the BEHs on either side join through it: initial U+FE91 and final U+FE90."
+    },
+    {
+     "id": "zwj-002",
+     "category": "zwnj-zwj",
+     "why": "A trailing ZWJ is join-causing, so the BEH before it is initial U+FE91 even though nothing follows."
+    },
+    {
+     "id": "lig-005",
+     "category": "ligature",
+     "why": "LAM followed by YEH is not a mandatory ligature."
+    },
+    {
+     "id": "maksura-001",
+     "category": "alef-maksura",
+     "why": "U+0649 ALEF MAKSURA has isolated form U+FEEF and final form U+FEF0; after a joining BEH it takes the final form U+FEF0, which is the pair..."
+    },
+    {
+     "id": "maksura-002",
+     "category": "alef-maksura",
+     "why": "U+064A YEH after a joining letter takes its final form U+FEF2."
+    },
+    {
+     "id": "marks-001",
+     "category": "marks",
+     "why": "U+064E ARABIC FATHA has joining type T (transparent): it does not break the join between the two BEHs."
+    },
+    {
+     "id": "marks-004",
+     "category": "marks",
+     "why": "Three BEHs with marks between them: initial, medial (U+FE92), final."
+    }
+   ]
+  },
+  {
+   "registry": "npm",
+   "name": "naqqash",
+   "kind": "shaping",
+   "version": "0.2.0",
+   "date": "2026-12-14",
+   "homepage": "https://github.com/anis-marrouchi/naqqash#readme",
+   "entry": "default.shape",
+   "vectors": 37,
+   "pass": 31,
+   "fail": 2,
+   "unsupported": 4,
+   "disputed_misses": 0,
+   "failing": [
+    {
+     "id": "zwj-001",
+     "category": "zwnj-zwj",
+     "why": "U+200D ZERO WIDTH JOINER has joining type C (join-causing), so the BEHs on either side join through it: initial U+FE91 and final U+FE90."
+    },
+    {
+     "id": "zwj-002",
+     "category": "zwnj-zwj",
+     "why": "A trailing ZWJ is join-causing, so the BEH before it is initial U+FE91 even though nothing follows."
+    }
+   ]
+  },
+  {
+   "registry": "npm",
+   "name": "unicode-arabic-shaping",
+   "kind": "shaping",
+   "version": "1.0.0",
+   "date": "2026-12-14",
+   "homepage": "https://github.com/avivkeller/unicode-packages/tree/main/packages/ucd/arabic-shaping#readme",
+   "entry": "default.toPresentationForms",
+   "vectors": 37,
+   "pass": 33,
+   "fail": 0,
+   "unsupported": 4,
+   "disputed_misses": 0,
+   "failing": []
+  },
+  {
+   "registry": "pypi",
+   "name": "arabic-reshaper",
+   "kind": "shaping",
+   "version": "3.1.0",
+   "date": "2026-12-14",
+   "homepage": "https://github.com/mpcabd/python-arabic-reshaper/",
+   "entry": "arabic_reshaper.reshape",
+   "vectors": 37,
+   "pass": 37,
+   "fail": 0,
+   "unsupported": 0,
+   "disputed_misses": 0,
+   "failing": []
+  },
+  {
+   "registry": "pypi",
+   "name": "devsamhan-arabic-bidi",
+   "kind": "shaping",
+   "version": "1.0.0",
+   "date": "2026-12-14",
+   "homepage": "https://github.com/devsamhan/devsamhan-arabic",
+   "entry": "module.reshape",
+   "vectors": 37,
+   "pass": 27,
+   "fail": 5,
+   "unsupported": 4,
+   "disputed_misses": 1,
+   "failing": [
+    {
+     "id": "zwj-001",
+     "category": "zwnj-zwj",
+     "why": "U+200D ZERO WIDTH JOINER has joining type C (join-causing), so the BEHs on either side join through it: initial U+FE91 and final U+FE90."
+    },
+    {
+     "id": "zwj-002",
+     "category": "zwnj-zwj",
+     "why": "A trailing ZWJ is join-causing, so the BEH before it is initial U+FE91 even though nothing follows."
+    },
+    {
+     "id": "lig-001",
+     "category": "ligature",
+     "why": "LAM followed by ALEF is a mandatory ligature: the isolated form is U+FEFB (UnicodeData.txt decomposition of U+FEFB is <isolated> 0644 0627)."
+    },
+    {
+     "id": "lig-002",
+     "category": "ligature",
+     "why": "The lam-alef pair takes its final form U+FEFC after a joining letter, and BEH before it is initial U+FE91."
+    },
+    {
+     "id": "lig-003",
+     "category": "ligature",
+     "why": "The isolated lam-alef U+FEFB ends in ALEF, which is R and does not join forward, so the BEH after it is isolated U+FE8F."
+    }
+   ]
+  },
+  {
+   "registry": "pypi",
+   "name": "kurdish-reshaper",
+   "kind": "shaping",
+   "version": "1.0",
+   "date": "2026-12-14",
+   "homepage": "",
+   "entry": "module.reshape",
+   "vectors": 37,
+   "pass": 5,
+   "fail": 27,
+   "unsupported": 4,
+   "disputed_misses": 1,
+   "failing": [
+    {
+     "id": "base-001",
+     "category": "baseline",
+     "why": "U+0628 BEH has joining type D and nothing joins it on either side, so it takes its isolated form U+FE8F (UnicodeData.txt <isolated>..."
+    },
+    {
+     "id": "base-002",
+     "category": "baseline",
+     "why": "U+0627 ALEF has joining type R and nothing precedes it, so it is isolated: U+FE8D."
+    },
+    {
+     "id": "base-003",
+     "category": "baseline",
+     "why": "U+0644 LAM isolated form is U+FEDD (U+FEDF is its initial form)."
+    },
+    {
+     "id": "join-001",
+     "category": "joining",
+     "why": "Two dual-joining letters: the first takes its initial form U+FE91, the second its final form U+FE90."
+    },
+    {
+     "id": "join-002",
+     "category": "joining",
+     "why": "BEH is D and joins forward, so it is initial U+FE91; ALEF is R and joins backward only, so it is final U+FE8E."
+    },
+    {
+     "id": "join-003",
+     "category": "joining",
+     "why": "ALEF is R: it joins only to a preceding letter and there is none, so it stays isolated U+FE8D and cannot carry a join forward to BEH, which..."
+    },
+    {
+     "id": "join-004",
+     "category": "joining",
+     "why": "Initial BEH, final ALEF, then an isolated BEH because the ALEF before it does not join forward."
+    },
+    {
+     "id": "join-005",
+     "category": "joining",
+     "why": "MEEM initial U+FEE3; REH final U+FEAE (REH is R, it joins backward only); HAH initial U+FEA3 because it cannot join backward to the REH but..."
+    },
+    {
+     "id": "zwnj-001",
+     "category": "zwnj-zwj",
+     "why": "U+200C ZERO WIDTH NON-JOINER has joining type U in DerivedJoiningType.txt, so both BEHs are isolated and the ZWNJ is passed through."
+    },
+    {
+     "id": "zwnj-002",
+     "category": "zwnj-zwj",
+     "why": "A ZWNJ between LAM and ALEF prevents the mandatory lam-alef ligature; both letters are isolated."
+    },
+    {
+     "id": "zwj-001",
+     "category": "zwnj-zwj",
+     "why": "U+200D ZERO WIDTH JOINER has joining type C (join-causing), so the BEHs on either side join through it: initial U+FE91 and final U+FE90."
+    },
+    {
+     "id": "lig-002",
+     "category": "ligature",
+     "why": "The lam-alef pair takes its final form U+FEFC after a joining letter, and BEH before it is initial U+FE91."
+    },
+    {
+     "id": "lig-003",
+     "category": "ligature",
+     "why": "The isolated lam-alef U+FEFB ends in ALEF, which is R and does not join forward, so the BEH after it is isolated U+FE8F."
+    },
+    {
+     "id": "lig-005",
+     "category": "ligature",
+     "why": "LAM followed by YEH is not a mandatory ligature."
+    },
+    {
+     "id": "tatweel-001",
+     "category": "tatweel",
+     "why": "U+0640 ARABIC TATWEEL has joining type C, so it carries the join: initial BEH, tatweel itself unchanged, final BEH."
+    },
+    {
+     "id": "maksura-001",
+     "category": "alef-maksura",
+     "why": "U+0649 ALEF MAKSURA has isolated form U+FEEF and final form U+FEF0; after a joining BEH it takes the final form U+FEF0, which is the pair..."
+    },
+    {
+     "id": "maksura-002",
+     "category": "alef-maksura",
+     "why": "U+064A YEH after a joining letter takes its final form U+FEF2."
+    },
+    {
+     "id": "hamza-001",
+     "category": "hamza",
+     "why": "U+0623 ALEF WITH HAMZA ABOVE isolated form is U+FE83."
+    },
+    {
+     "id": "hamza-002",
+     "category": "hamza",
+     "why": "U+0623 is R: after a joining letter it takes its final form U+FE84."
+    },
+    {
+     "id": "hamza-004",
+     "category": "hamza",
+     "why": "HAMZA is non-joining (type U), so it does not connect to the BEH before it and both letters are isolated."
+    },
+    {
+     "id": "digits-001",
+     "category": "digits",
+     "why": "Arabic-Indic digits U+0660..U+0669 have joining type U, so they do not join and the BEH before one is isolated."
+    },
+    {
+     "id": "digits-002",
+     "category": "digits",
+     "why": "The two BEHs join each other, and the digit that follows is untouched and breaks nothing it did not touch."
+    },
+    {
+     "id": "marks-001",
+     "category": "marks",
+     "why": "U+064E ARABIC FATHA has joining type T (transparent): it does not break the join between the two BEHs."
+    },
+    {
+     "id": "marks-002",
+     "category": "marks",
+     "why": "A mark after a letter changes nothing about that letter's form; it is emitted after it."
+    },
+    {
+     "id": "marks-003",
+     "category": "marks",
+     "why": "Several transparent marks in sequence keep their own order and do not alter the base letter."
+    },
+    {
+     "id": "marks-004",
+     "category": "marks",
+     "why": "Three BEHs with marks between them: initial, medial (U+FE92), final."
+    },
+    {
+     "id": "maksura-003",
+     "category": "alef-maksura",
+     "why": "A lone U+0649 ALEF MAKSURA takes its isolated form U+FEEF."
+    }
+   ]
+  },
+  {
+   "registry": "pypi",
+   "name": "nima-persianguard",
+   "kind": "shaping",
+   "version": "1.1.0",
+   "date": "2026-12-14",
+   "homepage": "",
+   "entry": "module.shape",
+   "vectors": 37,
+   "pass": 10,
+   "fail": 22,
+   "unsupported": 4,
+   "disputed_misses": 1,
+   "failing": [
+    {
+     "id": "join-001",
+     "category": "joining",
+     "why": "Two dual-joining letters: the first takes its initial form U+FE91, the second its final form U+FE90."
+    },
+    {
+     "id": "join-002",
+     "category": "joining",
+     "why": "BEH is D and joins forward, so it is initial U+FE91; ALEF is R and joins backward only, so it is final U+FE8E."
+    },
+    {
+     "id": "join-003",
+     "category": "joining",
+     "why": "ALEF is R: it joins only to a preceding letter and there is none, so it stays isolated U+FE8D and cannot carry a join forward to BEH, which..."
+    },
+    {
+     "id": "join-004",
+     "category": "joining",
+     "why": "Initial BEH, final ALEF, then an isolated BEH because the ALEF before it does not join forward."
+    },
+    {
+     "id": "join-005",
+     "category": "joining",
+     "why": "MEEM initial U+FEE3; REH final U+FEAE (REH is R, it joins backward only); HAH initial U+FEA3 because it cannot join backward to the REH but..."
+    },
+    {
+     "id": "zwnj-001",
+     "category": "zwnj-zwj",
+     "why": "U+200C ZERO WIDTH NON-JOINER has joining type U in DerivedJoiningType.txt, so both BEHs are isolated and the ZWNJ is passed through."
+    },
+    {
+     "id": "zwnj-002",
+     "category": "zwnj-zwj",
+     "why": "A ZWNJ between LAM and ALEF prevents the mandatory lam-alef ligature; both letters are isolated."
+    },
+    {
+     "id": "zwj-001",
+     "category": "zwnj-zwj",
+     "why": "U+200D ZERO WIDTH JOINER has joining type C (join-causing), so the BEHs on either side join through it: initial U+FE91 and final U+FE90."
+    },
+    {
+     "id": "lig-002",
+     "category": "ligature",
+     "why": "The lam-alef pair takes its final form U+FEFC after a joining letter, and BEH before it is initial U+FE91."
+    },
+    {
+     "id": "lig-003",
+     "category": "ligature",
+     "why": "The isolated lam-alef U+FEFB ends in ALEF, which is R and does not join forward, so the BEH after it is isolated U+FE8F."
+    },
+    {
+     "id": "lig-005",
+     "category": "ligature",
+     "why": "LAM followed by YEH is not a mandatory ligature."
+    },
+    {
+     "id": "tatweel-001",
+     "category": "tatweel",
+     "why": "U+0640 ARABIC TATWEEL has joining type C, so it carries the join: initial BEH, tatweel itself unchanged, final BEH."
+    },
+    {
+     "id": "maksura-001",
+     "category": "alef-maksura",
+     "why": "U+0649 ALEF MAKSURA has isolated form U+FEEF and final form U+FEF0; after a joining BEH it takes the final form U+FEF0, which is the pair..."
+    },
+    {
+     "id": "maksura-002",
+     "category": "alef-maksura",
+     "why": "U+064A YEH after a joining letter takes its final form U+FEF2."
+    },
+    {
+     "id": "hamza-002",
+     "category": "hamza",
+     "why": "U+0623 is R: after a joining letter it takes its final form U+FE84."
+    },
+    {
+     "id": "hamza-004",
+     "category": "hamza",
+     "why": "HAMZA is non-joining (type U), so it does not connect to the BEH before it and both letters are isolated."
+    },
+    {
+     "id": "digits-001",
+     "category": "digits",
+     "why": "Arabic-Indic digits U+0660..U+0669 have joining type U, so they do not join and the BEH before one is isolated."
+    },
+    {
+     "id": "digits-002",
+     "category": "digits",
+     "why": "The two BEHs join each other, and the digit that follows is untouched and breaks nothing it did not touch."
+    },
+    {
+     "id": "marks-001",
+     "category": "marks",
+     "why": "U+064E ARABIC FATHA has joining type T (transparent): it does not break the join between the two BEHs."
+    },
+    {
+     "id": "marks-002",
+     "category": "marks",
+     "why": "A mark after a letter changes nothing about that letter's form; it is emitted after it."
+    },
+    {
+     "id": "marks-003",
+     "category": "marks",
+     "why": "Several transparent marks in sequence keep their own order and do not alter the base letter."
+    },
+    {
+     "id": "marks-004",
+     "category": "marks",
+     "why": "Three BEHs with marks between them: initial, medial (U+FE92), final."
+    }
+   ]
+  },
+  {
+   "registry": "pypi",
+   "name": "pyarabicshaping",
+   "kind": "shaping",
+   "version": "1.0",
+   "date": "2026-12-14",
+   "homepage": "https://github.com/vorujack/pyarabicshaping",
+   "entry": "module.arabic_shape",
+   "vectors": 37,
+   "pass": 23,
+   "fail": 9,
+   "unsupported": 4,
+   "disputed_misses": 1,
+   "failing": [
+    {
+     "id": "join-003",
+     "category": "joining",
+     "why": "ALEF is R: it joins only to a preceding letter and there is none, so it stays isolated U+FE8D and cannot carry a join forward to BEH, which..."
+    },
+    {
+     "id": "zwj-001",
+     "category": "zwnj-zwj",
+     "why": "U+200D ZERO WIDTH JOINER has joining type C (join-causing), so the BEHs on either side join through it: initial U+FE91 and final U+FE90."
+    },
+    {
+     "id": "zwj-002",
+     "category": "zwnj-zwj",
+     "why": "A trailing ZWJ is join-causing, so the BEH before it is initial U+FE91 even though nothing follows."
+    },
+    {
+     "id": "tatweel-001",
+     "category": "tatweel",
+     "why": "U+0640 ARABIC TATWEEL has joining type C, so it carries the join: initial BEH, tatweel itself unchanged, final BEH."
+    },
+    {
+     "id": "hamza-004",
+     "category": "hamza",
+     "why": "HAMZA is non-joining (type U), so it does not connect to the BEH before it and both letters are isolated."
+    },
+    {
+     "id": "marks-001",
+     "category": "marks",
+     "why": "U+064E ARABIC FATHA has joining type T (transparent): it does not break the join between the two BEHs."
+    },
+    {
+     "id": "marks-002",
+     "category": "marks",
+     "why": "A mark after a letter changes nothing about that letter's form; it is emitted after it."
+    },
+    {
+     "id": "marks-003",
+     "category": "marks",
+     "why": "Several transparent marks in sequence keep their own order and do not alter the base letter."
+    },
+    {
+     "id": "marks-004",
+     "category": "marks",
+     "why": "Three BEHs with marks between them: initial, medial (U+FE92), final."
+    }
+   ]
+  }
+ ],
+ "bidi": [
+  {
+   "registry": "npm",
+   "name": "bidi-js",
+   "path": "",
+   "version": "1.1.0",
+   "date": "2026-12-14",
+   "basis": "Compared on resolved embedding levels",
+   "cases": 91610,
+   "mismatches": 0
+  },
+  {
+   "registry": "pypi",
+   "name": "python-bidi",
+   "path": "Python path",
+   "version": "0.6.12",
+   "date": "2026-12-14",
+   "basis": "Compared on resolved embedding levels",
+   "cases": 91610,
+   "mismatches": 14532
+  },
+  {
+   "registry": "pypi",
+   "name": "python-bidi",
+   "path": "Rust path",
+   "version": "0.6.12",
+   "date": "2026-12-14",
+   "basis": "Compared on visual order",
+   "cases": 91610,
+   "mismatches": 0
+  }
+ ],
+ "census": [
+  {
+   "registry": "npm",
+   "name": "@abaye123/pdfmake",
+   "bucket": "bidi",
+   "version": "0.3.12",
+   "homepage": "https://github.com/abaye123/pdfmake#readme"
+  },
+  {
+   "registry": "npm",
+   "name": "@alialhajhussein/rtl-kit",
+   "bucket": "bidi",
+   "version": "0.1.2",
+   "homepage": "https://www.npmjs.com/package/@alialhajhussein/rtl-kit"
+  },
+  {
+   "registry": "npm",
+   "name": "@bidiscope/core",
+   "bucket": "bidi",
+   "version": "0.1.0",
+   "homepage": "https://github.com/dadis0/bidiscope#readme"
+  },
+  {
+   "registry": "npm",
+   "name": "@harakah/remotion-arabic",
+   "bucket": "shaping",
+   "version": "0.2.0",
+   "homepage": "https://harakah.si"
+  },
+  {
+   "registry": "npm",
+   "name": "@marwandevspace/mcp-arabic-ms-word",
+   "bucket": "bidi",
+   "version": "1.3.2",
+   "homepage": "https://github.com/MarwanDevSpace/mcp-arabic-ms-word#readme"
+  },
+  {
+   "registry": "npm",
+   "name": "@mazarix/voice-kernel",
+   "bucket": "bidi",
+   "version": "0.4.0",
+   "homepage": "https://mazarix.com"
+  },
+  {
+   "registry": "npm",
+   "name": "@ottospace/mizan",
+   "bucket": "bidi",
+   "version": "0.4.0",
+   "homepage": "https://github.com/Otto-OttoSpace/mizan#readme"
+  },
+  {
+   "registry": "npm",
+   "name": "@roeej/openclaw-bidi-formatter",
+   "bucket": "bidi",
+   "version": "0.1.1",
+   "homepage": "https://github.com/RoeeJ/openclaw-bidi-formatter#readme"
+  },
+  {
+   "registry": "npm",
+   "name": "@vectojs/text",
+   "bucket": "shaping",
+   "version": "0.4.2",
+   "homepage": "https://github.com/vectojs/vectojs#readme"
+  },
+  {
+   "registry": "npm",
+   "name": "@weasel-js/text-shaping",
+   "bucket": "shaping",
+   "version": "2.1.0",
+   "homepage": "https://orochi235.github.io/weasel/"
+  },
+  {
+   "registry": "npm",
+   "name": "@yossidavid/react-pdf-rtl",
+   "bucket": "bidi",
+   "version": "0.1.0",
+   "homepage": "https://www.npmjs.com/package/@yossidavid/react-pdf-rtl"
+  },
+  {
+   "registry": "npm",
+   "name": "antigravity-bidi",
+   "bucket": "bidi",
+   "version": "1.0.1",
+   "homepage": "https://github.com/Fares2135/antigravity-bidi#readme"
+  },
+  {
+   "registry": "npm",
+   "name": "arabic-bidi-shaper",
+   "bucket": "bidi",
+   "version": "0.1.1",
+   "homepage": "https://mutawafiq.opus-studio.pro/"
+  },
+  {
+   "registry": "npm",
+   "name": "arabic-honorific-ligatures",
+   "bucket": "shaping",
+   "version": "1.5.1",
+   "homepage": "https://baalwi.net"
+  },
+  {
+   "registry": "npm",
+   "name": "arabicfmt",
+   "bucket": "bidi",
+   "version": "0.1.3",
+   "homepage": "https://github.com/cc1a2b/arabicfmt#readme"
+  },
+  {
+   "registry": "npm",
+   "name": "arabicfmt-mcp",
+   "bucket": "bidi",
+   "version": "0.1.1",
+   "homepage": "https://github.com/cc1a2b/arabicfmt#readme"
+  },
+  {
+   "registry": "npm",
+   "name": "bidi-dir",
+   "bucket": "bidi",
+   "version": "1.0.0",
+   "homepage": "https://avize.app"
+  },
+  {
+   "registry": "npm",
+   "name": "bidi-kit",
+   "bucket": "bidi",
+   "version": "0.1.1",
+   "homepage": "https://github.com/Nour-yahyaoui/ui-storm#readme"
+  },
+  {
+   "registry": "npm",
+   "name": "bidi-shaper",
+   "bucket": "bidi",
+   "version": "0.1.2",
+   "homepage": "https://github.com/cc1a2b/bidi-shaper#readme"
+  },
+  {
+   "registry": "npm",
+   "name": "bidifix-core",
+   "bucket": "bidi",
+   "version": "0.1.12",
+   "homepage": "https://github.com/islam-abdo-1/BidiFix#readme"
+  },
+  {
+   "registry": "npm",
+   "name": "dsh-fa-bidi",
+   "bucket": "bidi",
+   "version": "1.3.0",
+   "homepage": "https://github.com/alifirozjaei/dsh-fa-bidi#readme"
+  },
+  {
+   "registry": "npm",
+   "name": "dsh-plugin-rtl-text",
+   "bucket": "bidi",
+   "version": "0.2.2",
+   "homepage": "https://github.com/MojtabaFaraji/dsh-plugin-rtl-text#readme"
+  },
+  {
+   "registry": "npm",
+   "name": "fatura-zatca",
+   "bucket": "bidi",
+   "version": "0.2.1",
+   "homepage": "https://mutawafiq.opus-studio.pro/"
+  },
+  {
+   "registry": "npm",
+   "name": "kashida",
+   "bucket": "shaping",
+   "version": "0.7.1",
+   "homepage": "https://github.com/Otto-OttoSpace/kashida#readme"
+  },
+  {
+   "registry": "npm",
+   "name": "pdf-lib-arabic",
+   "bucket": "bidi",
+   "version": "0.1.0",
+   "homepage": "https://github.com/ogcalyps/pdf-lib-arabic#readme"
+  },
+  {
+   "registry": "npm",
+   "name": "pi-arabic-rtl",
+   "bucket": "bidi",
+   "version": "0.1.2",
+   "homepage": "https://pi.dev/packages"
+  },
+  {
+   "registry": "npm",
+   "name": "pi-bidi",
+   "bucket": "bidi",
+   "version": "0.1.0",
+   "homepage": "https://github.com/shaharyair/pi-bidi#readme"
+  },
+  {
+   "registry": "npm",
+   "name": "pi-persian-rtl",
+   "bucket": "bidi",
+   "version": "0.1.1",
+   "homepage": "https://pi.dev/packages"
+  },
+  {
+   "registry": "npm",
+   "name": "pi-rtl",
+   "bucket": "shaping",
+   "version": "0.1.1",
+   "homepage": "https://www.npmjs.com/package/pi-rtl"
+  },
+  {
+   "registry": "npm",
+   "name": "react-native-rtl-reshaper",
+   "bucket": "shaping",
+   "version": "1.0.3",
+   "homepage": "https://github.com/h-assefi/React-Native-Rtl-Reshaper#readme"
+  },
+  {
+   "registry": "npm",
+   "name": "rtl-text-tools",
+   "bucket": "bidi",
+   "version": "1.3.0",
+   "homepage": "https://github.com/homayounmmdy/rtl-text-tools#readme"
+  },
+  {
+   "registry": "npm",
+   "name": "unicode-shield",
+   "bucket": "bidi",
+   "version": "0.9.1",
+   "homepage": "https://github.com/a-y-ibrahim/unicode-shield#readme"
+  },
+  {
+   "registry": "pypi",
+   "name": "BidiHandler",
+   "bucket": "bidi",
+   "version": "0.0.1",
+   "homepage": "https://github.com/Hawary13/RTL-BasedBidirectionalTextHandler"
+  },
+  {
+   "registry": "pypi",
+   "name": "PersianConverter",
+   "bucket": "shaping",
+   "version": "1.0.11",
+   "homepage": "https://github.com/komeylian/PersianConverter"
+  },
+  {
+   "registry": "pypi",
+   "name": "arabic-extract",
+   "bucket": "shaping",
+   "version": "0.1.0",
+   "homepage": "https://github.com/balswyan/arabic-extract"
+  },
+  {
+   "registry": "pypi",
+   "name": "arabic-fix",
+   "bucket": "shaping",
+   "version": "0.4.1",
+   "homepage": "https://github.com/your-org/arabic-fix"
+  },
+  {
+   "registry": "pypi",
+   "name": "arabic-fixtures",
+   "bucket": "shaping",
+   "version": "0.1.0",
+   "homepage": "https://github.com/Alaa-Taieb/does-it-arabic/tree/main/packages/arabic-fixtures"
+  },
+  {
+   "registry": "pypi",
+   "name": "arabic-lint",
+   "bucket": "shaping",
+   "version": "0.8.0",
+   "homepage": "https://github.com/Syamjith-NK/arabic-lint"
+  },
+  {
+   "registry": "pypi",
+   "name": "arabic-pdf-rag",
+   "bucket": "shaping",
+   "version": "0.1.0",
+   "homepage": "https://msalatmani.org"
+  },
+  {
+   "registry": "pypi",
+   "name": "arabic-repair",
+   "bucket": "shaping",
+   "version": "0.1.0",
+   "homepage": "https://github.com/balswyan/arabic-repair"
+  },
+  {
+   "registry": "pypi",
+   "name": "arabic-reshaper-fork",
+   "bucket": "shaping",
+   "version": "2.0.14",
+   "homepage": "https://mpcabd.xyz/python-arabic-text-reshaper/"
+  },
+  {
+   "registry": "pypi",
+   "name": "arabic-rt",
+   "bucket": "shaping",
+   "version": "0.1.4",
+   "homepage": "https://github.com/balswyan/arabic-rt"
+  },
+  {
+   "registry": "pypi",
+   "name": "arabicpdf",
+   "bucket": "shaping",
+   "version": "0.1.1",
+   "homepage": "https://github.com/youssef-pplo/arabicpdf"
+  },
+  {
+   "registry": "pypi",
+   "name": "arabicscript",
+   "bucket": "shaping",
+   "version": "0.1.4",
+   "homepage": "https://github.com/arnizamani/arabicscript"
+  },
+  {
+   "registry": "pypi",
+   "name": "arabikit",
+   "bucket": "shaping",
+   "version": "0.2.0",
+   "homepage": "https://github.com/yourusername/arabikit"
+  },
+  {
+   "registry": "pypi",
+   "name": "django-bidi-input",
+   "bucket": "bidi",
+   "version": "1.3.0",
+   "homepage": "https://github.com/omidshojaee/django-bidi-input"
+  },
+  {
+   "registry": "pypi",
+   "name": "farsi-wordcloud",
+   "bucket": "shaping",
+   "version": "0.1.0",
+   "homepage": "https://github.com/parvvaresh/word_cloud_fa"
+  },
+  {
+   "registry": "pypi",
+   "name": "pdf2text-arabic",
+   "bucket": "shaping",
+   "version": "1.4.0",
+   "homepage": "https://github.com/TajEddineMarmoul/PDF2Text-Arabic"
+  },
+  {
+   "registry": "pypi",
+   "name": "persian-print",
+   "bucket": "shaping",
+   "version": "0.1.4",
+   "homepage": "https://github.com/manus-agent/persian_print"
+  },
+  {
+   "registry": "pypi",
+   "name": "persiankivy",
+   "bucket": "shaping",
+   "version": "0.1.1",
+   "homepage": ""
+  },
+  {
+   "registry": "pypi",
+   "name": "persianutils",
+   "bucket": "shaping",
+   "version": "2.0.0",
+   "homepage": "https://github.com/ishto7/persianutils"
+  },
+  {
+   "registry": "pypi",
+   "name": "print-arabic",
+   "bucket": "shaping",
+   "version": "0.1",
+   "homepage": "https://github.com/azwri/print_arabic"
+  },
+  {
+   "registry": "pypi",
+   "name": "rtl",
+   "bucket": "shaping",
+   "version": "0.4.3",
+   "homepage": "UNKNOWN"
+  },
+  {
+   "registry": "pypi",
+   "name": "urdu-text-eval",
+   "bucket": "shaping",
+   "version": "1.0",
+   "homepage": "https://github.com/local/urdu-text-eval"
+  },
+  {
+   "registry": "pypi",
+   "name": "urdu2roman",
+   "bucket": "shaping",
+   "version": "0.0.1",
+   "homepage": ""
+  },
+  {
+   "registry": "pypi",
+   "name": "urdunorm",
+   "bucket": "shaping",
+   "version": "0.1.1",
+   "homepage": "https://github.com/hunzed/urdunorm"
+  }
+ ]
+}

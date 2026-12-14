@@ -1,0 +1,87 @@
+name: Arabic text check
+description: >
+  Find pre-shaped Arabic pasted into source, joiners that do nothing, and numbers that mix
+  digit systems, and check the shaping libraries a repository depends on against the Arabic
+  shaping conformance vectors that were actually measured. Reads text and manifests only:
+  no install, no build, no network, no GPU.
+author: Murad
+branding:
+  icon: type
+  color: purple
+
+inputs:
+  paths:
+    description: Files or directories to scan, one per line or comma separated. Defaults to the repository root.
+    required: false
+    default: .
+  rules:
+    description: >
+      Comma separated rule names. `default` (presentation-forms, joiner, digits, dependency) or
+      `all` (also tatweel, which is opt-in because it cannot tell decoration from padding).
+      A name prefixed with `-` removes it.
+    required: false
+    default: default
+  ignore:
+    description: Glob patterns to skip, one per line or comma separated. `**` crosses directories.
+    required: false
+    default: ""
+  fail-on:
+    description: >
+      Severity that fails the job: `none` (default), `notice`, `warning` or `error`. The default
+      reports without failing, so a first run cannot break anyone's CI.
+    required: false
+    default: none
+  annotations:
+    description: Write workflow annotations for the findings. Set to false to keep the summary only.
+    required: false
+    default: "true"
+  summary:
+    description: Write a job summary table.
+    required: false
+    default: "true"
+  sarif-file:
+    description: >
+      Path to write a SARIF 2.1.0 log to, for upload with github/codeql-action/upload-sarif.
+      Empty writes nothing.
+    required: false
+    default: ""
+  deps:
+    description: Check declared npm and PyPI dependencies against the measured conformance results.
+    required: false
+    default: "true"
+  max-file-size-kb:
+    description: Skip files larger than this.
+    required: false
+    default: "2048"
+  max-per-rule-per-file:
+    description: >
+      When one rule fires more than this many times in one file, fold the findings into the first
+      one with a count. Keeps a 1,200-glyph data file to one annotation.
+    required: false
+    default: "5"
+  max-findings:
+    description: Stop after this many findings overall.
+    required: false
+    default: "500"
+  max-annotations:
+    description: >
+      Maximum annotations written to the log. GitHub shows about ten warning annotations per step;
+      everything else is in the job summary.
+    required: false
+    default: "10"
+
+outputs:
+  findings:
+    description: Total number of findings.
+  errors:
+    description: Findings at error severity.
+  warnings:
+    description: Findings at warning severity.
+  notices:
+    description: Findings at notice severity.
+  files-scanned:
+    description: Number of text files read.
+
+runs:
+  using: node24
+  main: src/main.js

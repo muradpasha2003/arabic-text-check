@@ -1,0 +1,61 @@
+name: test
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: node ${{ matrix.node }} on ${{ matrix.os }}
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest, windows-latest]
+        node: ["24"]
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: ${{ matrix.node }}
+      - run: npm test
+      - name: the generated Unicode data still matches
+        if: runner.os == 'Linux'
+        run: python3 tools/build-unicode-data.py --check
+
+  self-check:
+    name: run the action on this repository
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: ./
+        with:
+          fail-on: none
+          sarif-file: arabic-text-check.sarif
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: sarif
+          path: arabic-text-check.sarif
+
+  failing-fixture:
+    name: fail-on warning exits 1 on the dirty fixture
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: ./
+        id: check
+        with:
+          paths: test/fixtures/dirty
+          fail-on: warning
+        continue-on-error: true
+      - name: the step above has to have failed
+        run: |
+          if [ "${{ steps.check.outcome }}" != "failure" ]; then
+            echo "fail-on: warning did not fail the job"
+            exit 1
+          fi

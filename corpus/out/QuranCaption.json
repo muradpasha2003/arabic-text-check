@@ -1,0 +1,127 @@
+{
+  "version": "0.1.0",
+  "scanned": {
+    "files": 2479,
+    "withArabic": 458,
+    "bytes": 57674207,
+    "collapsed": 167359
+  },
+  "counts": {
+    "findings": 8,
+    "errors": 0,
+    "warnings": 2,
+    "notices": 6
+  },
+  "depStats": {
+    "manifests": 3,
+    "declared": 84,
+    "measured": 0,
+    "failing": 0,
+    "clean": 0,
+    "censusOnly": 0,
+    "bidiMismatch": 0
+  },
+  "findings": [
+    {
+      "rule": "presentation-forms",
+      "line": 476,
+      "column": 13,
+      "endColumn": 16,
+      "message": "3 pre-shaped characters (U+FB51, U+FB52, U+FB53) — the shaped form of \"ٱٻٻ\". Store logical-order Arabic and let the renderer shape it. Text pasted from a PDF, a chat window or a screenshot arrives shaped like this.",
+      "data": {
+        "logical": "ٱٻٻ"
+      },
+      "severity": "warning",
+      "path": "src/lib/services/FontProvider.ts"
+    },
+    {
+      "rule": "presentation-forms",
+      "line": 487,
+      "column": 13,
+      "endColumn": 18,
+      "message": "5 pre-shaped characters (U+FB72, U+FB73, U+FB74, U+FB75, U+FB76) — the shaped form of \"ڄڄڄڄڃ\". Store logical-order Arabic and let the renderer shape it. Text pasted from a PDF, a chat window or a screenshot arrives shaped like this.",
+      "data": {
+        "logical": "ڄڄڄڄڃ"
+      },
+      "severity": "warning",
+      "path": "src/lib/services/FontProvider.ts"
+    },
+    {
+      "rule": "presentation-forms",
+      "line": 2,
+      "column": 13,
+      "endColumn": 14,
+      "severity": "notice",
+      "message": "1 pre-shaped character (U+FB51) — the shaped form of \"ٱ\". Store logical-order Arabic and let the renderer shape it. Text pasted from a PDF, a chat window or a screenshot arrives shaped like this. …and 83668 more like this in this file.",
+      "data": {
+        "logical": "ٱ",
+        "collapsed": 83668
+      },
+      "path": "static/QPC1/qpc-v1.json"
+    },
+    {
+      "rule": "presentation-forms",
+      "line": 2,
+      "column": 13,
+      "endColumn": 14,
+      "severity": "notice",
+      "message": "1 pre-shaped character (U+FC41) — the shaped form of \"لخ\". Store logical-order Arabic and let the renderer shape it. Text pasted from a PDF, a chat window or a screenshot arrives shaped like this. …and 83650 more like this in this file.",
+      "data": {
+        "logical": "لخ",
+        "collapsed": 83650
+      },
+      "path": "static/QPC2/qpc-v2.json"
+    },
+    {
+      "rule": "presentation-forms",
+      "line": 1,
+      "column": 8102,
+      "endColumn": 8103,
+      "message": "1 pre-shaped character (U+FE8E) — the shaped form of \"ا\". Store logical-order Arabic and let the renderer shape it. Text pasted from a PDF, a chat window or a screenshot arrives shaped like this.",
+      "data": {
+        "logical": "ا"
+      },
+      "severity": "notice",
+      "path": "static/quran/4.json"
+    },
+    {
+      "rule": "presentation-forms",
+      "line": 1,
+      "column": 849969,
+      "endColumn": 849970,
+      "message": "1 pre-shaped character (U+FEC7) — the shaped form of \"ظ\". Store logical-order Arabic and let the renderer shape it. Text pasted from a PDF, a chat window or a screenshot arrives shaped like this.",
+      "data": {
+        "logical": "ظ"
+      },
+      "severity": "notice",
+      "path": "static/translations/wbw/ur.json"
+    },
+    {
+      "rule": "presentation-forms",
+      "line": 290,
+      "column": 13,
+      "endColumn": 14,
+      "severity": "notice",
+      "message": "1 pre-shaped character (U+FC41) — the shaped form of \"لخ\". Store logical-order Arabic and let the renderer shape it. Text pasted from a PDF, a chat window or a screenshot arrives shaped like this. …and 33 more like this in this file.",
+      "data": {
+        "logical": "لخ",
+        "collapsed": 33
+      },
+      "path": "tests/client/lib/components/projectEditor/videoPreview/VideoOverlay.svelte.spec.ts"
+    },
+    {
+      "rule": "presentation-forms",
+      "line": 191,
+      "column": 20,
+      "endColumn": 21,
+      "severity": "notice",
+      "message": "1 pre-shaped character (U+FCAD) — the shaped form of \"سج\". Store logical-order Arabic and let the renderer shape it. Text pasted from a PDF, a chat window or a screenshot arrives shaped like this. …and 8 more like this in this file.",
+      "data": {
+        "logical": "سج",
+        "collapsed": 8
+      },
+      "path": "tests/client/lib/services/ExportScreenshot.spec.ts"
+    }
+  ],
+  "truncated": false
+}

@@ -1,0 +1,30 @@
+name: corpus
+
+# The measurement that keeps the rules honest, run on demand and once a month.
+# It clones public repositories, so it is not part of the pull request flow.
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 6 1 * *"
+
+permissions:
+  contents: read
+
+jobs:
+  corpus:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: "24"
+      - run: ./corpus/run.sh "$RUNNER_TEMP/corpus"
+      - name: fail if the corpus report changed
+        run: git diff --exit-code corpus/RESULTS.md
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: corpus-results
+          path: corpus/RESULTS.md

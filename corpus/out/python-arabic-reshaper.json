@@ -1,0 +1,66 @@
+{
+  "version": "0.1.0",
+  "scanned": {
+    "files": 21,
+    "withArabic": 6,
+    "bytes": 129419,
+    "collapsed": 222
+  },
+  "counts": {
+    "findings": 3,
+    "errors": 0,
+    "warnings": 0,
+    "notices": 3
+  },
+  "depStats": {
+    "manifests": 1,
+    "declared": 0,
+    "measured": 0,
+    "failing": 0,
+    "clean": 0,
+    "censusOnly": 0,
+    "bidiMismatch": 0
+  },
+  "findings": [
+    {
+      "rule": "presentation-forms",
+      "line": 24,
+      "column": 31,
+      "endColumn": 36,
+      "message": "5 pre-shaped characters (U+FE8D, U+FEDF, U+FEB4, U+FEFC, U+FEE1) — the shaped form of \"السلام\". Store logical-order Arabic and let the renderer shape it. Text pasted from a PDF, a chat window or a screenshot arrives shaped like this. …and 210 more like this in this file.",
+      "data": {
+        "logical": "السلام",
+        "collapsed": 210
+      },
+      "severity": "notice",
+      "path": "arabic_reshaper/tests/test_002_reshaping.py"
+    },
+    {
+      "rule": "presentation-forms",
+      "line": 25,
+      "column": 23,
+      "endColumn": 28,
+      "message": "5 pre-shaped characters (U+FB7C, U+FBDA, U+FEE3, U+FE8E, U+FEE5) — the shaped form of \"چۆمان\". Store logical-order Arabic and let the renderer shape it. Text pasted from a PDF, a chat window or a screenshot arrives shaped like this. …and 5 more like this in this file.",
+      "data": {
+        "logical": "چۆمان",
+        "collapsed": 5
+      },
+      "severity": "notice",
+      "path": "arabic_reshaper/tests/test_003_reshaping.py"
+    },
+    {
+      "rule": "presentation-forms",
+      "line": 21,
+      "column": 22,
+      "endColumn": 23,
+      "severity": "notice",
+      "message": "1 pre-shaped character (U+FEE2) — the shaped form of \"م\". Store logical-order Arabic and let the renderer shape it. Text pasted from a PDF, a chat window or a screenshot arrives shaped like this. …and 7 more like this in this file.",
+      "data": {
+        "logical": "م",
+        "collapsed": 7
+      },
+      "path": "arabic_reshaper/tests/test_005_kurdish.py"
+    }
+  ],
+  "truncated": false
+}

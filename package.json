@@ -1,0 +1,14 @@
+{
+  "name": "arabic-text-check",
+  "version": "0.1.0",
+  "private": true,
+  "description": "GitHub Action: catch pre-shaped Arabic in source and check shaping dependencies against measured conformance vectors",
+  "license": "MIT",
+  "main": "src/main.js",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "lint:data": "python3 tools/build-unicode-data.py --check"
+  },
+  "repository": { "type": "git", "url": "https://github.com/muradpasha2003/arabic-text-check.git" }
+}

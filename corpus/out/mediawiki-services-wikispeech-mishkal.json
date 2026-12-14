@@ -1,0 +1,98 @@
+{
+  "version": "0.1.0",
+  "scanned": {
+    "files": 386,
+    "withArabic": 118,
+    "bytes": 7290906
+  },
+  "counts": {
+    "findings": 6,
+    "errors": 0,
+    "warnings": 5,
+    "notices": 1
+  },
+  "depStats": {
+    "manifests": 1,
+    "declared": 11,
+    "measured": 0,
+    "failing": 0,
+    "clean": 0,
+    "censusOnly": 0,
+    "bidiMismatch": 0
+  },
+  "findings": [
+    {
+      "rule": "presentation-forms",
+      "line": 333,
+      "column": 15,
+      "endColumn": 16,
+      "message": "1 pre-shaped character (U+FEF7) — the shaped form of \"لأ\". Store logical-order Arabic and let the renderer shape it. Text pasted from a PDF, a chat window or a screenshot arrives shaped like this.",
+      "data": {
+        "logical": "لأ"
+      },
+      "severity": "notice",
+      "path": "docs/ChangeLog.txt"
+    },
+    {
+      "rule": "presentation-forms",
+      "line": 350,
+      "column": 34,
+      "endColumn": 35,
+      "message": "1 pre-shaped character (U+FEFB) — the shaped form of \"لا\". Store logical-order Arabic and let the renderer shape it. Text pasted from a PDF, a chat window or a screenshot arrives shaped like this.",
+      "data": {
+        "logical": "لا"
+      },
+      "severity": "warning",
+      "path": "support/yaraspell/spelltools.py"
+    },
+    {
+      "rule": "presentation-forms",
+      "line": 350,
+      "column": 59,
+      "endColumn": 60,
+      "message": "1 pre-shaped character (U+FEFB) — the shaped form of \"لا\". Store logical-order Arabic and let the renderer shape it. Text pasted from a PDF, a chat window or a screenshot arrives shaped like this.",
+      "data": {
+        "logical": "لا"
+      },
+      "severity": "warning",
+      "path": "support/yaraspell/spelltools.py"
+    },
+    {
+      "rule": "presentation-forms",
+      "line": 457,
+      "column": 11,
+      "endColumn": 12,
+      "message": "1 pre-shaped character (U+FEFB) — the shaped form of \"لا\". Store logical-order Arabic and let the renderer shape it. Text pasted from a PDF, a chat window or a screenshot arrives shaped like this.",
+      "data": {
+        "logical": "لا"
+      },
+      "severity": "warning",
+      "path": "support/yaraspell/spelltools.py"
+    },
+    {
+      "rule": "presentation-forms",
+      "line": 491,
+      "column": 4,
+      "endColumn": 5,
+      "message": "1 pre-shaped character (U+FEFB) — the shaped form of \"لا\". Store logical-order Arabic and let the renderer shape it. Text pasted from a PDF, a chat window or a screenshot arrives shaped like this.",
+      "data": {
+        "logical": "لا"
+      },
+      "severity": "warning",
+      "path": "support/yaraspell/spelltools.py"
+    },
+    {
+      "rule": "presentation-forms",
+      "line": 492,
+      "column": 3,
+      "endColumn": 4,
+      "message": "1 pre-shaped character (U+FEFB) — the shaped form of \"لا\". Store logical-order Arabic and let the renderer shape it. Text pasted from a PDF, a chat window or a screenshot arrives shaped like this.",
+      "data": {
+        "logical": "لا"
+      },
+      "severity": "warning",
+      "path": "support/yaraspell/spelltools.py"
+    }
+  ],
+  "truncated": false
+}

@@ -1,0 +1,637 @@
+{
+ "generated": "recorded by tools/measure.py",
+ "kit": {
+  "vectors": 37,
+  "vector_file": "vectors/vectors.json"
+ },
+ "runs": [
+  {
+   "library": "naqqash",
+   "registry": "npm",
+   "entry": "default.shape",
+   "adapter": "node {kit}/adapters/js/naqqash.mjs",
+   "setup": "npm --prefix {kit}/adapters/js install",
+   "status": "tested",
+   "vectors": 37,
+   "fail": 2,
+   "unsupported": 4,
+   "disputed_misses": 0,
+   "failing": [
+    {
+     "id": "zwj-001",
+     "category": "zwnj-zwj",
+     "rule": "U+200D ZERO WIDTH JOINER has joining type C (join-causing), so the BEHs on either side join through it: initial U+FE91 and final U+FE90."
+    },
+    {
+     "id": "zwj-002",
+     "category": "zwnj-zwj",
+     "rule": "A trailing ZWJ is join-causing, so the BEH before it is initial U+FE91 even though nothing follows."
+    }
+   ],
+   "disputed_failing": [],
+   "pass": 31
+  },
+  {
+   "library": "arabic-persian-reshaper",
+   "registry": "npm",
+   "entry": "ArabicShaper.convertArabic",
+   "adapter": "node {kit}/adapters/js/arabic-persian-reshaper.mjs",
+   "setup": "npm --prefix {kit}/adapters/js install",
+   "status": "tested",
+   "vectors": 37,
+   "fail": 3,
+   "unsupported": 4,
+   "disputed_misses": 1,
+   "failing": [
+    {
+     "id": "zwj-001",
+     "category": "zwnj-zwj",
+     "rule": "U+200D ZERO WIDTH JOINER has joining type C (join-causing), so the BEHs on either side join through it: initial U+FE91 and final U+FE90."
+    },
+    {
+     "id": "zwj-002",
+     "category": "zwnj-zwj",
+     "rule": "A trailing ZWJ is join-causing, so the BEH before it is initial U+FE91 even though nothing follows."
+    },
+    {
+     "id": "maksura-001",
+     "category": "alef-maksura",
+     "rule": "U+0649 ALEF MAKSURA has isolated form U+FEEF and final form U+FEF0; after a joining BEH it takes the final form U+FEF0, which is the pair engines get wrong when they confuse it with the isolated form."
+    }
+   ],
+   "disputed_failing": [
+    "lig-004"
+   ],
+   "pass": 29
+  },
+  {
+   "library": "arabic-reshaper",
+   "registry": "npm",
+   "entry": "default.reshape",
+   "adapter": "node {kit}/adapters/js/javascript-arabic-reshaper.mjs",
+   "setup": "npm --prefix {kit}/adapters/js install",
+   "status": "tested",
+   "vectors": 37,
+   "fail": 2,
+   "unsupported": 4,
+   "disputed_misses": 1,
+   "failing": [
+    {
+     "id": "zwj-001",
+     "category": "zwnj-zwj",
+     "rule": "U+200D ZERO WIDTH JOINER has joining type C (join-causing), so the BEHs on either side join through it: initial U+FE91 and final U+FE90."
+    },
+    {
+     "id": "zwj-002",
+     "category": "zwnj-zwj",
+     "rule": "A trailing ZWJ is join-causing, so the BEH before it is initial U+FE91 even though nothing follows."
+    }
+   ],
+   "disputed_failing": [
+    "lig-004"
+   ],
+   "pass": 30
+  },
+  {
+   "library": "js-arabic-reshaper",
+   "registry": "npm",
+   "entry": "default.reshape",
+   "adapter": "node {npm}/auto.mjs js-arabic-reshaper",
+   "setup": "npm install js-arabic-reshaper",
+   "status": "tested",
+   "vectors": 37,
+   "fail": 7,
+   "unsupported": 4,
+   "disputed_misses": 1,
+   "failing": [
+    {
+     "id": "zwj-001",
+     "category": "zwnj-zwj",
+     "rule": "U+200D ZERO WIDTH JOINER has joining type C (join-causing), so the BEHs on either side join through it: initial U+FE91 and final U+FE90."
+    },
+    {
+     "id": "zwj-002",
+     "category": "zwnj-zwj",
+     "rule": "A trailing ZWJ is join-causing, so the BEH before it is initial U+FE91 even though nothing follows."
+    },
+    {
+     "id": "lig-005",
+     "category": "ligature",
+     "rule": "LAM followed by YEH is not a mandatory ligature. UnicodeData.txt lists 23 two-part decompositions that start with LAM: the four LAM + ALEF variants (U+FEF5..U+FEFC) are the required set, and the rest, including LAM + YEH (U+FC44, U+FC87), are optional FCxx font features, out of scope here. LAM takes its initial form U+FEDF and YEH its final form U+FEF2."
+    },
+    {
+     "id": "maksura-001",
+     "category": "alef-maksura",
+     "rule": "U+0649 ALEF MAKSURA has isolated form U+FEEF and final form U+FEF0; after a joining BEH it takes the final form U+FEF0, which is the pair engines get wrong when they confuse it with the isolated form."
+    },
+    {
+     "id": "maksura-002",
+     "category": "alef-maksura",
+     "rule": "U+064A YEH after a joining letter takes its final form U+FEF2. This is the pair that catches engines confusing YEH with ALEF MAKSURA."
+    },
+    {
+     "id": "marks-001",
+     "category": "marks",
+     "rule": "U+064E ARABIC FATHA has joining type T (transparent): it does not break the join between the two BEHs."
+    },
+    {
+     "id": "marks-004",
+     "category": "marks",
+     "rule": "Three BEHs with marks between them: initial, medial (U+FE92), final. The marks stay in place and the join runs through them."
+    }
+   ],
+   "disputed_failing": [
+    "lig-004"
+   ],
+   "pass": 25
+  },
+  {
+   "library": "@basharh/arabic-reshaper",
+   "registry": "npm",
+   "entry": "default.convertArabic",
+   "adapter": "node {npm}/auto.mjs @basharh/arabic-reshaper",
+   "setup": "npm install @basharh/arabic-reshaper",
+   "status": "tested",
+   "vectors": 37,
+   "fail": 2,
+   "unsupported": 4,
+   "disputed_misses": 1,
+   "failing": [
+    {
+     "id": "zwj-001",
+     "category": "zwnj-zwj",
+     "rule": "U+200D ZERO WIDTH JOINER has joining type C (join-causing), so the BEHs on either side join through it: initial U+FE91 and final U+FE90."
+    },
+    {
+     "id": "zwj-002",
+     "category": "zwnj-zwj",
+     "rule": "A trailing ZWJ is join-causing, so the BEH before it is initial U+FE91 even though nothing follows."
+    }
+   ],
+   "disputed_failing": [
+    "lig-004"
+   ],
+   "pass": 30
+  },
+  {
+   "library": "@devsamhan/arabic-bidi",
+   "registry": "npm",
+   "entry": "default.reshape",
+   "adapter": "node {npm}/auto.mjs @devsamhan/arabic-bidi",
+   "setup": "npm install @devsamhan/arabic-bidi",
+   "status": "tested",
+   "vectors": 37,
+   "fail": 5,
+   "unsupported": 4,
+   "disputed_misses": 1,
+   "failing": [
+    {
+     "id": "zwj-001",
+     "category": "zwnj-zwj",
+     "rule": "U+200D ZERO WIDTH JOINER has joining type C (join-causing), so the BEHs on either side join through it: initial U+FE91 and final U+FE90."
+    },
+    {
+     "id": "zwj-002",
+     "category": "zwnj-zwj",
+     "rule": "A trailing ZWJ is join-causing, so the BEH before it is initial U+FE91 even though nothing follows."
+    },
+    {
+     "id": "lig-001",
+     "category": "ligature",
+     "rule": "LAM followed by ALEF is a mandatory ligature: the isolated form is U+FEFB (UnicodeData.txt decomposition of U+FEFB is <isolated> 0644 0627)."
+    },
+    {
+     "id": "lig-002",
+     "category": "ligature",
+     "rule": "The lam-alef pair takes its final form U+FEFC after a joining letter, and BEH before it is initial U+FE91."
+    },
+    {
+     "id": "lig-003",
+     "category": "ligature",
+     "rule": "The isolated lam-alef U+FEFB ends in ALEF, which is R and does not join forward, so the BEH after it is isolated U+FE8F."
+    }
+   ],
+   "disputed_failing": [
+    "lig-004"
+   ],
+   "pass": 27
+  },
+  {
+   "library": "unicode-arabic-shaping",
+   "registry": "npm",
+   "entry": "default.toPresentationForms",
+   "adapter": "node {npm}/auto.mjs unicode-arabic-shaping",
+   "setup": "npm install unicode-arabic-shaping",
+   "status": "tested",
+   "vectors": 37,
+   "fail": 0,
+   "unsupported": 4,
+   "disputed_misses": 0,
+   "failing": [],
+   "disputed_failing": [],
+   "pass": 33
+  },
+  {
+   "library": "arabic-reshaper",
+   "registry": "pypi",
+   "entry": "arabic_reshaper.reshape",
+   "adapter": "python3 {kit}/adapters/arabic_reshaper/adapter.py",
+   "setup": "pip install arabic-reshaper python-bidi",
+   "status": "tested",
+   "vectors": 37,
+   "fail": 0,
+   "unsupported": 0,
+   "disputed_misses": 0,
+   "failing": [],
+   "disputed_failing": [],
+   "pass": 37
+  },
+  {
+   "library": "pyarabicshaping",
+   "registry": "pypi",
+   "entry": "module.arabic_shape",
+   "adapter": "python3 {kit}/adapters/python/auto.py pyarabicshaping",
+   "setup": "pip install pyarabicshaping",
+   "status": "tested",
+   "vectors": 37,
+   "fail": 9,
+   "unsupported": 4,
+   "disputed_misses": 1,
+   "failing": [
+    {
+     "id": "join-003",
+     "category": "joining",
+     "rule": "ALEF is R: it joins only to a preceding letter and there is none, so it stays isolated U+FE8D and cannot carry a join forward to BEH, which is therefore isolated too."
+    },
+    {
+     "id": "zwj-001",
+     "category": "zwnj-zwj",
+     "rule": "U+200D ZERO WIDTH JOINER has joining type C (join-causing), so the BEHs on either side join through it: initial U+FE91 and final U+FE90."
+    },
+    {
+     "id": "zwj-002",
+     "category": "zwnj-zwj",
+     "rule": "A trailing ZWJ is join-causing, so the BEH before it is initial U+FE91 even though nothing follows."
+    },
+    {
+     "id": "tatweel-001",
+     "category": "tatweel",
+     "rule": "U+0640 ARABIC TATWEEL has joining type C, so it carries the join: initial BEH, tatweel itself unchanged, final BEH."
+    },
+    {
+     "id": "hamza-004",
+     "category": "hamza",
+     "rule": "HAMZA is non-joining (type U), so it does not connect to the BEH before it and both letters are isolated."
+    },
+    {
+     "id": "marks-001",
+     "category": "marks",
+     "rule": "U+064E ARABIC FATHA has joining type T (transparent): it does not break the join between the two BEHs."
+    },
+    {
+     "id": "marks-002",
+     "category": "marks",
+     "rule": "A mark after a letter changes nothing about that letter's form; it is emitted after it."
+    },
+    {
+     "id": "marks-003",
+     "category": "marks",
+     "rule": "Several transparent marks in sequence keep their own order and do not alter the base letter."
+    },
+    {
+     "id": "marks-004",
+     "category": "marks",
+     "rule": "Three BEHs with marks between them: initial, medial (U+FE92), final. The marks stay in place and the join runs through them."
+    }
+   ],
+   "disputed_failing": [
+    "lig-004"
+   ],
+   "pass": 23
+  },
+  {
+   "library": "devsamhan-arabic-bidi",
+   "registry": "pypi",
+   "entry": "module.reshape",
+   "adapter": "python3 {kit}/adapters/python/auto.py devsamhan_arabic_bidi",
+   "setup": "pip install devsamhan-arabic-bidi",
+   "status": "tested",
+   "vectors": 37,
+   "fail": 5,
+   "unsupported": 4,
+   "disputed_misses": 1,
+   "failing": [
+    {
+     "id": "zwj-001",
+     "category": "zwnj-zwj",
+     "rule": "U+200D ZERO WIDTH JOINER has joining type C (join-causing), so the BEHs on either side join through it: initial U+FE91 and final U+FE90."
+    },
+    {
+     "id": "zwj-002",
+     "category": "zwnj-zwj",
+     "rule": "A trailing ZWJ is join-causing, so the BEH before it is initial U+FE91 even though nothing follows."
+    },
+    {
+     "id": "lig-001",
+     "category": "ligature",
+     "rule": "LAM followed by ALEF is a mandatory ligature: the isolated form is U+FEFB (UnicodeData.txt decomposition of U+FEFB is <isolated> 0644 0627)."
+    },
+    {
+     "id": "lig-002",
+     "category": "ligature",
+     "rule": "The lam-alef pair takes its final form U+FEFC after a joining letter, and BEH before it is initial U+FE91."
+    },
+    {
+     "id": "lig-003",
+     "category": "ligature",
+     "rule": "The isolated lam-alef U+FEFB ends in ALEF, which is R and does not join forward, so the BEH after it is isolated U+FE8F."
+    }
+   ],
+   "disputed_failing": [
+    "lig-004"
+   ],
+   "pass": 27
+  },
+  {
+   "library": "kurdish-reshaper",
+   "registry": "pypi",
+   "entry": "module.reshape",
+   "adapter": "python3 {kit}/adapters/python/auto.py kurdish_reshaper",
+   "setup": "pip install kurdish-reshaper",
+   "status": "tested",
+   "vectors": 37,
+   "fail": 27,
+   "unsupported": 4,
+   "disputed_misses": 1,
+   "failing": [
+    {
+     "id": "base-001",
+     "category": "baseline",
+     "rule": "U+0628 BEH has joining type D and nothing joins it on either side, so it takes its isolated form U+FE8F (UnicodeData.txt <isolated> decomposition)."
+    },
+    {
+     "id": "base-002",
+     "category": "baseline",
+     "rule": "U+0627 ALEF has joining type R and nothing precedes it, so it is isolated: U+FE8D."
+    },
+    {
+     "id": "base-003",
+     "category": "baseline",
+     "rule": "U+0644 LAM isolated form is U+FEDD (U+FEDF is its initial form)."
+    },
+    {
+     "id": "join-001",
+     "category": "joining",
+     "rule": "Two dual-joining letters: the first takes its initial form U+FE91, the second its final form U+FE90."
+    },
+    {
+     "id": "join-002",
+     "category": "joining",
+     "rule": "BEH is D and joins forward, so it is initial U+FE91; ALEF is R and joins backward only, so it is final U+FE8E."
+    },
+    {
+     "id": "join-003",
+     "category": "joining",
+     "rule": "ALEF is R: it joins only to a preceding letter and there is none, so it stays isolated U+FE8D and cannot carry a join forward to BEH, which is therefore isolated too."
+    },
+    {
+     "id": "join-004",
+     "category": "joining",
+     "rule": "Initial BEH, final ALEF, then an isolated BEH because the ALEF before it does not join forward."
+    },
+    {
+     "id": "join-005",
+     "category": "joining",
+     "rule": "MEEM initial U+FEE3; REH final U+FEAE (REH is R, it joins backward only); HAH initial U+FEA3 because it cannot join backward to the REH but does join forward; BEH medial U+FE92; ALEF final U+FE8E."
+    },
+    {
+     "id": "zwnj-001",
+     "category": "zwnj-zwj",
+     "rule": "U+200C ZERO WIDTH NON-JOINER has joining type U in DerivedJoiningType.txt, so both BEHs are isolated and the ZWNJ is passed through."
+    },
+    {
+     "id": "zwnj-002",
+     "category": "zwnj-zwj",
+     "rule": "A ZWNJ between LAM and ALEF prevents the mandatory lam-alef ligature; both letters are isolated."
+    },
+    {
+     "id": "zwj-001",
+     "category": "zwnj-zwj",
+     "rule": "U+200D ZERO WIDTH JOINER has joining type C (join-causing), so the BEHs on either side join through it: initial U+FE91 and final U+FE90."
+    },
+    {
+     "id": "lig-002",
+     "category": "ligature",
+     "rule": "The lam-alef pair takes its final form U+FEFC after a joining letter, and BEH before it is initial U+FE91."
+    },
+    {
+     "id": "lig-003",
+     "category": "ligature",
+     "rule": "The isolated lam-alef U+FEFB ends in ALEF, which is R and does not join forward, so the BEH after it is isolated U+FE8F."
+    },
+    {
+     "id": "lig-005",
+     "category": "ligature",
+     "rule": "LAM followed by YEH is not a mandatory ligature. UnicodeData.txt lists 23 two-part decompositions that start with LAM: the four LAM + ALEF variants (U+FEF5..U+FEFC) are the required set, and the rest, including LAM + YEH (U+FC44, U+FC87), are optional FCxx font features, out of scope here. LAM takes its initial form U+FEDF and YEH its final form U+FEF2."
+    },
+    {
+     "id": "tatweel-001",
+     "category": "tatweel",
+     "rule": "U+0640 ARABIC TATWEEL has joining type C, so it carries the join: initial BEH, tatweel itself unchanged, final BEH."
+    },
+    {
+     "id": "maksura-001",
+     "category": "alef-maksura",
+     "rule": "U+0649 ALEF MAKSURA has isolated form U+FEEF and final form U+FEF0; after a joining BEH it takes the final form U+FEF0, which is the pair engines get wrong when they confuse it with the isolated form."
+    },
+    {
+     "id": "maksura-002",
+     "category": "alef-maksura",
+     "rule": "U+064A YEH after a joining letter takes its final form U+FEF2. This is the pair that catches engines confusing YEH with ALEF MAKSURA."
+    },
+    {
+     "id": "hamza-001",
+     "category": "hamza",
+     "rule": "U+0623 ALEF WITH HAMZA ABOVE isolated form is U+FE83."
+    },
+    {
+     "id": "hamza-002",
+     "category": "hamza",
+     "rule": "U+0623 is R: after a joining letter it takes its final form U+FE84."
+    },
+    {
+     "id": "hamza-004",
+     "category": "hamza",
+     "rule": "HAMZA is non-joining (type U), so it does not connect to the BEH before it and both letters are isolated."
+    },
+    {
+     "id": "digits-001",
+     "category": "digits",
+     "rule": "Arabic-Indic digits U+0660..U+0669 have joining type U, so they do not join and the BEH before one is isolated."
+    },
+    {
+     "id": "digits-002",
+     "category": "digits",
+     "rule": "The two BEHs join each other, and the digit that follows is untouched and breaks nothing it did not touch."
+    },
+    {
+     "id": "marks-001",
+     "category": "marks",
+     "rule": "U+064E ARABIC FATHA has joining type T (transparent): it does not break the join between the two BEHs."
+    },
+    {
+     "id": "marks-002",
+     "category": "marks",
+     "rule": "A mark after a letter changes nothing about that letter's form; it is emitted after it."
+    },
+    {
+     "id": "marks-003",
+     "category": "marks",
+     "rule": "Several transparent marks in sequence keep their own order and do not alter the base letter."
+    },
+    {
+     "id": "marks-004",
+     "category": "marks",
+     "rule": "Three BEHs with marks between them: initial, medial (U+FE92), final. The marks stay in place and the join runs through them."
+    },
+    {
+     "id": "maksura-003",
+     "category": "alef-maksura",
+     "rule": "A lone U+0649 ALEF MAKSURA takes its isolated form U+FEEF."
+    }
+   ],
+   "disputed_failing": [
+    "lig-004"
+   ],
+   "pass": 5
+  },
+  {
+   "library": "nima-persianguard",
+   "registry": "pypi",
+   "entry": "module.shape",
+   "adapter": "python3 {kit}/adapters/python/auto.py nima_persianguard",
+   "setup": "pip install nima-persianguard",
+   "status": "tested",
+   "vectors": 37,
+   "fail": 22,
+   "unsupported": 4,
+   "disputed_misses": 1,
+   "failing": [
+    {
+     "id": "join-001",
+     "category": "joining",
+     "rule": "Two dual-joining letters: the first takes its initial form U+FE91, the second its final form U+FE90."
+    },
+    {
+     "id": "join-002",
+     "category": "joining",
+     "rule": "BEH is D and joins forward, so it is initial U+FE91; ALEF is R and joins backward only, so it is final U+FE8E."
+    },
+    {
+     "id": "join-003",
+     "category": "joining",
+     "rule": "ALEF is R: it joins only to a preceding letter and there is none, so it stays isolated U+FE8D and cannot carry a join forward to BEH, which is therefore isolated too."
+    },
+    {
+     "id": "join-004",
+     "category": "joining",
+     "rule": "Initial BEH, final ALEF, then an isolated BEH because the ALEF before it does not join forward."
+    },
+    {
+     "id": "join-005",
+     "category": "joining",
+     "rule": "MEEM initial U+FEE3; REH final U+FEAE (REH is R, it joins backward only); HAH initial U+FEA3 because it cannot join backward to the REH but does join forward; BEH medial U+FE92; ALEF final U+FE8E."
+    },
+    {
+     "id": "zwnj-001",
+     "category": "zwnj-zwj",
+     "rule": "U+200C ZERO WIDTH NON-JOINER has joining type U in DerivedJoiningType.txt, so both BEHs are isolated and the ZWNJ is passed through."
+    },
+    {
+     "id": "zwnj-002",
+     "category": "zwnj-zwj",
+     "rule": "A ZWNJ between LAM and ALEF prevents the mandatory lam-alef ligature; both letters are isolated."
+    },
+    {
+     "id": "zwj-001",
+     "category": "zwnj-zwj",
+     "rule": "U+200D ZERO WIDTH JOINER has joining type C (join-causing), so the BEHs on either side join through it: initial U+FE91 and final U+FE90."
+    },
+    {
+     "id": "lig-002",
+     "category": "ligature",
+     "rule": "The lam-alef pair takes its final form U+FEFC after a joining letter, and BEH before it is initial U+FE91."
+    },
+    {
+     "id": "lig-003",
+     "category": "ligature",
+     "rule": "The isolated lam-alef U+FEFB ends in ALEF, which is R and does not join forward, so the BEH after it is isolated U+FE8F."
+    },
+    {
+     "id": "lig-005",
+     "category": "ligature",
+     "rule": "LAM followed by YEH is not a mandatory ligature. UnicodeData.txt lists 23 two-part decompositions that start with LAM: the four LAM + ALEF variants (U+FEF5..U+FEFC) are the required set, and the rest, including LAM + YEH (U+FC44, U+FC87), are optional FCxx font features, out of scope here. LAM takes its initial form U+FEDF and YEH its final form U+FEF2."
+    },
+    {
+     "id": "tatweel-001",
+     "category": "tatweel",
+     "rule": "U+0640 ARABIC TATWEEL has joining type C, so it carries the join: initial BEH, tatweel itself unchanged, final BEH."
+    },
+    {
+     "id": "maksura-001",
+     "category": "alef-maksura",
+     "rule": "U+0649 ALEF MAKSURA has isolated form U+FEEF and final form U+FEF0; after a joining BEH it takes the final form U+FEF0, which is the pair engines get wrong when they confuse it with the isolated form."
+    },
+    {
+     "id": "maksura-002",
+     "category": "alef-maksura",
+     "rule": "U+064A YEH after a joining letter takes its final form U+FEF2. This is the pair that catches engines confusing YEH with ALEF MAKSURA."
+    },
+    {
+     "id": "hamza-002",
+     "category": "hamza",
+     "rule": "U+0623 is R: after a joining letter it takes its final form U+FE84."
+    },
+    {
+     "id": "hamza-004",
+     "category": "hamza",
+     "rule": "HAMZA is non-joining (type U), so it does not connect to the BEH before it and both letters are isolated."
+    },
+    {
+     "id": "digits-001",
+     "category": "digits",
+     "rule": "Arabic-Indic digits U+0660..U+0669 have joining type U, so they do not join and the BEH before one is isolated."
+    },
+    {
+     "id": "digits-002",
+     "category": "digits",
+     "rule": "The two BEHs join each other, and the digit that follows is untouched and breaks nothing it did not touch."
+    },
+    {
+     "id": "marks-001",
+     "category": "marks",
+     "rule": "U+064E ARABIC FATHA has joining type T (transparent): it does not break the join between the two BEHs."
+    },
+    {
+     "id": "marks-002",
+     "category": "marks",
+     "rule": "A mark after a letter changes nothing about that letter's form; it is emitted after it."
+    },
+    {
+     "id": "marks-003",
+     "category": "marks",
+     "rule": "Several transparent marks in sequence keep their own order and do not alter the base letter."
+    },
+    {
+     "id": "marks-004",
+     "category": "marks",
+     "rule": "Three BEHs with marks between them: initial, medial (U+FE92), final. The marks stay in place and the join runs through them."
+    }
+   ],
+   "disputed_failing": [
+    "lig-004"
+   ],
+   "pass": 10
+  }
+ ]
+}

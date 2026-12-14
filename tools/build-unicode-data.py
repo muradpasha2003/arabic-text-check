@@ -144,6 +144,20 @@ def main():
             current = open(OUT, encoding="utf-8").read()
         except FileNotFoundError:
             current = ""
+        try:
+            recorded = json.loads(current)["unicode_version"]
+        except (ValueError, KeyError):
+            recorded = ""
+        if recorded and recorded != data["unicode_version"]:
+            # Python carries its own copy of the database, so the same script
+            # run on a newer interpreter produces different tables. Say which
+            # version made the file instead of failing with a bare diff.
+            print(
+                "data/unicode.json was generated with Unicode %s; this Python has Unicode %s. "
+                "Run the generator with a Python that carries %s (3.10 for Unicode 13), or "
+                "regenerate and commit the result." % (recorded, data["unicode_version"], recorded)
+            )
+            return 1
         if current != text:
             print("data/unicode.json is out of date; run tools/build-unicode-data.py")
             return 1

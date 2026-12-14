@@ -23,7 +23,14 @@ jobs:
         with:
           node-version: ${{ matrix.node }}
       - run: npm test
-      - name: the generated Unicode data still matches
+      - name: python 3.10 for the data check
+        if: runner.os == 'Linux'
+        uses: actions/setup-python@v5
+        with:
+          # data/unicode.json records the Unicode version that generated it, and
+          # Python carries its own copy of the database: 3.10 carries Unicode 13.
+          python-version: "3.10"
+      - name: check the data
         if: runner.os == 'Linux'
         run: python3 tools/build-unicode-data.py --check
 
